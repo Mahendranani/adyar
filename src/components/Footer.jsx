@@ -52,6 +52,9 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/10 text-center text-xs">
           <p>&copy; {currentYear} Adyar Sri Veeranjaneya Swamy Temple. All Rights Reserved.</p>
         </div>
+        <div className="mt-12 pt-8 border-t border-white/10 text-center text-xs">
+          <p>Designed and Developed by <a href="https://brandandbrandz.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-saffron)] transition-colors">Brand & Brandz</a></p>
+        </div>
       </div>
     </footer>
   );
