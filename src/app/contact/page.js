@@ -44,7 +44,7 @@ export default function ContactPage() {
             <div className="space-y-8">
               {/* Address */}
               <div className="flex items-start space-x-4">
-                <div className="text-2xl text-[var(--color-saffron)] mt-1">📍</div>
+                <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Address</h3>
                   <p className="text-gray-700 leading-relaxed">
@@ -57,7 +57,7 @@ export default function ContactPage() {
 
               {/* Timings */}
               <div className="flex items-start space-x-4">
-                <div className="text-2xl text-[var(--color-saffron)] mt-1">🕒</div>
+                <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Temple Timings</h3>
                   <p className="text-gray-700 leading-relaxed">
@@ -69,7 +69,7 @@ export default function ContactPage() {
 
               {/* Contact */}
               <div className="flex items-start space-x-4">
-                <div className="text-2xl text-[var(--color-saffron)] mt-1">📞</div>
+                <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Contact Details</h3>
                   <p className="text-gray-700 leading-relaxed">

@@ -67,8 +67,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:-mt-32">
             {/* Card 1 */}
             <div className="bg-white p-10 shadow-xl border-t-4 border-[var(--color-saffron)] text-center group hover:-translate-y-2 transition-transform duration-300">
-              <div className="text-5xl mb-6 text-[var(--color-saffron)] group-hover:scale-110 transition-transform duration-300">
-                <Image src="/images/1.jpeg" alt="Temple Decor" width={100} height={10} className="object-cover object-contain items-center justify-center" />
+              <div className="flex justify-center mb-6 group-hover:scale-105 transition-transform duration-300">
+                <Image src="/images/1.jpeg" alt="Daily Poojas" width={400} height={250} className="object-cover rounded-xl shadow-md w-full h-48" />
               </div>
               <h3 className="text-2xl font-serif font-bold mb-4 text-[var(--color-text-dark)]">Daily Poojas</h3>
               <p className="text-gray-600 leading-relaxed">
@@ -78,8 +78,8 @@ export default function Home() {
 
             {/* Card 2 */}
             <div className="bg-white p-10 shadow-xl border-t-4 border-[var(--color-deep-red)] text-center group hover:-translate-y-2 transition-transform duration-300">
-              <div className="text-5xl mb-6 text-[var(--color-deep-red)] group-hover:scale-110 transition-transform duration-300">
-                <Image src="/images/2.jpeg" alt="Temple Decor" width={300} height={100} className="object-cover" />
+              <div className="flex justify-center mb-6 group-hover:scale-105 transition-transform duration-300">
+                <Image src="/images/5.jpeg" alt="Special Events" width={400} height={250} className="object-cover rounded-xl shadow-md w-full h-48" />
               </div>
               <h3 className="text-2xl font-serif font-bold mb-4 text-[var(--color-text-dark)]">Special Events</h3>
               <p className="text-gray-600 leading-relaxed">
@@ -89,8 +89,8 @@ export default function Home() {
 
             {/* Card 3 */}
             <div className="bg-white p-10 shadow-xl border-t-4 border-[var(--color-gold)] text-center group hover:-translate-y-2 transition-transform duration-300">
-              <div className="text-5xl mb-6 text-[var(--color-gold)] group-hover:scale-110 transition-transform duration-300">
-                <Image src="/images/3.jpeg" alt="Temple Decor" width={300} height={100} className="object-cover" />
+              <div className="flex justify-center mb-6 group-hover:scale-105 transition-transform duration-300">
+                <Image src="/images/9.jpeg" alt="Get Involved" width={400} height={250} className="object-cover rounded-xl shadow-md w-full h-48" />
               </div>
               <h3 className="text-2xl font-serif font-bold mb-4 text-[var(--color-text-dark)]">Get Involved</h3>
               <p className="text-gray-600 leading-relaxed">

@@ -58,7 +58,9 @@ export default function PoojasPage() {
           {/* Daily Sevas */}
           <div className="bg-white p-8 shadow-lg border-l-4 border-[var(--color-saffron)] rounded-r-lg">
             <div className="flex items-center space-x-4 mb-8">
-              <div className="w-12 h-12 rounded-full bg-[var(--color-saffron)]/10 flex items-center justify-center text-2xl">🌅</div>
+              <div className="w-12 h-12 rounded-full overflow-hidden shadow-sm relative shrink-0 border-2 border-[var(--color-saffron)]/20">
+                <Image src="/images/7.jpeg" alt="Daily Sevas Icon" fill className="object-cover" />
+              </div>
               <h2 className="text-3xl font-serif font-bold text-[var(--color-text-dark)]">Daily Sevas</h2>
             </div>
             <ul className="space-y-4">
@@ -74,7 +76,9 @@ export default function PoojasPage() {
           {/* Special Sevas */}
           <div className="bg-white p-8 shadow-lg border-l-4 border-[var(--color-deep-red)] rounded-r-lg">
             <div className="flex items-center space-x-4 mb-8">
-              <div className="w-12 h-12 rounded-full bg-[var(--color-deep-red)]/5 flex items-center justify-center text-2xl">✨</div>
+              <div className="w-12 h-12 rounded-full overflow-hidden shadow-sm relative shrink-0 border-2 border-[var(--color-deep-red)]/10">
+                <Image src="/images/8.jpeg" alt="Special Sevas Icon" fill className="object-cover" />
+              </div>
               <h2 className="text-3xl font-serif font-bold text-[var(--color-text-dark)]">Special Sevas</h2>
             </div>
             <ul className="space-y-4">
