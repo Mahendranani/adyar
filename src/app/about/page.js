@@ -12,7 +12,7 @@ export default function AboutPage() {
       <section className="relative py-24 bg-[var(--color-text-dark)] flex items-center justify-center">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/image/4.jpeg"
+            src="/images/4.jpeg"
             alt="Temple Architecture"
             fill
             className="object-cover opacity-30 mix-blend-luminosity"
