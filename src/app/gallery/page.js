@@ -1,14 +1,12 @@
+"use client";
 import Image from "next/image";
-
-export const metadata = {
-  title: "Gallery | Adyar Sri Veeranjaneya Swamy Temple",
-  description: "View moments of devotion, daily rituals, and grand celebrations at our temple.",
-};
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function GalleryPage() {
+  const { t } = useLanguage();
   const sections = [
     {
-      title: "Daily Rituals",
+      title: t("Daily Rituals", "ದಿನನಿತ್ಯದ ಧಾರ್ಮಿಕ ವಿಧಿಗಳು"),
       icon: "",
       images: [
         "/images/1.jpeg",
@@ -17,7 +15,7 @@ export default function GalleryPage() {
       ]
     },
     {
-      title: "Festivals",
+      title: t("Festivals", "ಹಬ್ಬಗಳು"),
       icon: "",
       images: [
         "/images/7.jpeg",
@@ -26,7 +24,7 @@ export default function GalleryPage() {
       ]
     },
     {
-      title: "Devotee Participation",
+      title: t("Devotee Participation", "ಭಕ್ತರ ಸಹಭಾಗಿತ್ವ"),
       icon: "",
       images: [
         "/images/4.jpeg",
@@ -35,7 +33,7 @@ export default function GalleryPage() {
       ]
     },
     {
-      title: "Temple Architecture",
+      title: t("Temple Architecture", "ದೇವಸ್ಥಾನದ ವಾಸ್ತುಶಿಲ್ಪ"),
       icon: "",
       images: [
         "/images/1.jpeg",
@@ -49,10 +47,11 @@ export default function GalleryPage() {
     <div className="flex flex-col min-h-screen pt-20 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
       <section className="py-16 text-center px-4">
-        <h1 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-4">Temple Gallery</h1>
+        <h1 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-4">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ")}</h1>
         <div className="w-24 h-1 bg-[var(--color-saffron)] mx-auto mb-6"></div>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.
+          {t("A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.",
+             "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.")}
         </p>
       </section>
 
@@ -77,7 +76,7 @@ export default function GalleryPage() {
                   {/* Hover Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                     <span className="text-white font-medium tracking-wider uppercase text-sm border-b border-[var(--color-gold)] pb-1">
-                      View full
+                      {t("View full", "ಪೂರ್ತಿ ನೋಡಿ")}
                     </span>
                   </div>
                 </div>

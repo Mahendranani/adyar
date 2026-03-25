@@ -2,8 +2,10 @@
 import { useState } from "react";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function DonationPage() {
+  const { t } = useLanguage();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -24,8 +26,19 @@ export default function DonationPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const finalAmount = formData.customAmount || formData.amount;
-    alert(`Initiating secure payment of ₹${finalAmount} for ${formData.category}.`);
+    alert(t(`Initiating secure payment of ₹${finalAmount} for ${formData.category}.`, 
+            `₹${finalAmount} ಮೊತ್ತದ ಸುರಕ್ಷಿತ ಪಾವತಿಯನ್ನು ${t(formData.category, {
+              "General Donation": "ಸಾಮಾನ್ಯ ದೇಣಿಗೆ",
+              "Festival Sponsorship": "ಹಬ್ಬದ ಪ್ರಾಯೋಜಕತ್ವ",
+              "Annadanam": "ಅನ್ನದಾನ"
+            }[formData.category])} ಗಾಗಿ ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ.`));
   };
+
+  const categories = [
+    { id: "General Donation", en: "General Donation", kn: "ಸಾಮಾನ್ಯ ದೇಣಿಗೆ" },
+    { id: "Festival Sponsorship", en: "Festival Sponsorship", kn: "ಹಬ್ಬದ ಪ್ರಾಯೋಜಕತ್ವ" },
+    { id: "Annadanam", en: "Annadanam", kn: "ಅನ್ನದಾನ" }
+  ];
 
   return (
     <div className="flex flex-col min-h-screen pt-20 bg-gray-50">
@@ -34,8 +47,11 @@ export default function DonationPage() {
         <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">Support the Temple</h1>
-          <p className="text-lg text-white/90">Donations help sustain temple operations, rituals, festivals, and community services. Your generous contribution ensures the continuation of our sacred traditions.</p>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Support the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ")}</h1>
+          <p className="text-lg text-white/90 max-w-3xl mx-auto">
+            {t("Donations help sustain temple operations, rituals, festivals, and community services. Your generous contribution ensures the continuation of our sacred traditions.",
+               "ದೇಣಿಗೆಗಳು ದೇವಸ್ಥಾನದ ನಿರ್ವಹಣೆ, ಉತ್ಸವಗಳು ಮತ್ತು ಸಮುದಾಯ ಸೇವೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ. ನಿಮ್ಮ ಉದಾರ ಕೊಡುಗೆಯು ನಮ್ಮ ಪವಿತ್ರ ಸಂಪ್ರದಾಯಗಳ ಮುಂದುವರಿಕೆಯನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.")}
+          </p>
         </div>
         </section>
 
@@ -48,19 +64,25 @@ export default function DonationPage() {
               <Image src="/images/3.jpeg" alt="Temple Decor" width={400} height={400} className="object-cover rounded-full" />
             </div>
             <div className="relative z-10 flex-grow pt-80">
-              <h3 className="text-2xl font-serif font-bold mb-8 text-white drop-shadow-sm">Why Donate?</h3>
+              <h3 className="text-2xl font-serif font-bold mb-8 text-white drop-shadow-sm">{t("Why Donate?", "ಯಾಕೆ ದೇಣಿಗೆ ನೀಡಬೇಕು?")}</h3>
               <ul className="space-y-6">
                 <li className="flex items-start">
                   <span className="text-white mt-1 mr-4">✓</span>
-                  <p className="text-white/90"><strong className="text-white">General Donation:</strong> Supports daily poojas, maintenance, and temple staff welfare.</p>
+                  <p className="text-white/90">
+                    <strong className="text-white">{t("General Donation:", "ಸಾಮಾನ್ಯ ದೇಣಿಗೆ:")}</strong> {t("Supports daily poojas, maintenance, and temple staff welfare.", "ದಿನನಿತ್ಯದ ಪೂಜೆಗಳು, ನಿರ್ವಹಣೆ ಮತ್ತು ಸಿಬ್ಬಂದಿ ಕಲ್ಯಾಣಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.")}
+                  </p>
                 </li>
                 <li className="flex items-start">
                   <span className="text-white mt-1 mr-4">✓</span>
-                  <p className="text-white/90"><strong className="text-white">Festival Sponsorship:</strong> Funds grand celebrations like Hanuman Jayanti and Horakanike.</p>
+                  <p className="text-white/90">
+                    <strong className="text-white">{t("Festival Sponsorship:", "ಹಬ್ಬದ ಪ್ರಾಯೋಜಕತ್ವ:")}</strong> {t("Funds grand celebrations like Hanuman Jayanti and Horakanike.", "ಹನುಮ ಜಯಂತಿ ಮತ್ತು ಹೊರಕಾಣಿಕೆಯಂತಹ ಭವ್ಯ ಆಚರಣೆಗಳಿಗೆ ಧನಸಹಾಯ ನೀಡುತ್ತದೆ.")}
+                  </p>
                 </li>
                 <li className="flex items-start">
                   <span className="text-white mt-1 mr-4">✓</span>
-                  <p className="text-white/90"><strong className="text-white">Annadanam:</strong> Contributes to feeding thousands of devotees visiting the temple.</p>
+                  <p className="text-white/90">
+                    <strong className="text-white">{t("Annadanam:", "ಅನ್ನದಾನ:")}</strong> {t("Contributes to feeding thousands of devotees visiting the temple.", "ದೇವಸ್ಥಾನಕ್ಕೆ ಭೇಟಿ ನೀಡುವ ಸಾವಿರಾರು ಭಕ್ತರಿಗೆ ಅನ್ನದಾನ ನೀಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.")}
+                  </p>
                 </li>
               </ul>
             </div>
@@ -68,28 +90,28 @@ export default function DonationPage() {
             <div className="relative z-10 mt-12 pt-8 border-t border-white/10 flex items-center gap-4">
               <span className="text-2xl"></span>
               <div>
-                <p className="font-semibold text-[var(--color-gold)]">100% Secure Transaction</p>
-                <p className="text-xs text-white/60">Your payment information is encrypted and safe.</p>
+                <p className="font-semibold text-[var(--color-gold)]">{t("100% Secure Transaction", "100% ಸುರಕ್ಷಿತ ವ್ಯವಹಾರ")}</p>
+                <p className="text-xs text-white/60">{t("Your payment information is encrypted and safe.", "ನಿಮ್ಮ ಪಾವತಿ ಮಾಹಿತಿಯು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದ್ದು ಸುರಕ್ಷಿತವಾಗಿದೆ.")}</p>
               </div>
             </div>
           </div>
 
           {/* Right Side: Form */}
           <div className="lg:w-3/5 p-10 md:p-14">
-            <h2 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-8 border-b pb-4">Donation Details</h2>
+            <h2 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-8 border-b pb-4">{t("Donation Details", "ದೇಣಿಗೆ ವಿವರಗಳು")}</h2>
             
             <form onSubmit={handleSubmit} className="space-y-8">
               {/* Category */}
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-3">Select Category *</label>
+                <label className="block text-sm font-medium text-gray-700 mb-3">{t("Select Category *", "ಪ್ರವರ್ಗವನ್ನು ಆರಿಸಿ *")}</label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  {["General Donation", "Festival Sponsorship", "Annadanam"].map((cat) => (
-                    <label key={cat} className={`border rounded-lg p-4 cursor-pointer text-center transition-all ${
-                      formData.category === cat ? "border-[var(--color-saffron)] bg-[var(--color-saffron)]/5 ring-1 ring-[var(--color-saffron)]" : "border-gray-200 hover:border-gray-300"
+                  {categories.map((cat) => (
+                    <label key={cat.id} className={`border rounded-lg p-4 cursor-pointer text-center transition-all ${
+                      formData.category === cat.id ? "border-[var(--color-saffron)] bg-[var(--color-saffron)]/5 ring-1 ring-[var(--color-saffron)]" : "border-gray-200 hover:border-gray-300"
                     }`}>
-                      <input type="radio" name="category" value={cat} checked={formData.category === cat} onChange={handleChange} className="sr-only" />
-                      <span className={`font-medium text-sm ${formData.category === cat ? "text-[var(--color-saffron)]" : "text-gray-700"}`}>
-                        {cat}
+                      <input type="radio" name="category" value={cat.id} checked={formData.category === cat.id} onChange={handleChange} className="sr-only" />
+                      <span className={`font-medium text-sm ${formData.category === cat.id ? "text-[var(--color-saffron)]" : "text-gray-700"}`}>
+                        {t(cat.en, cat.kn)}
                       </span>
                     </label>
                   ))}
@@ -98,7 +120,7 @@ export default function DonationPage() {
 
               {/* Amount Selection */}
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-3">Donation Amount (₹) *</label>
+                <label className="block text-sm font-medium text-gray-700 mb-3">{t("Donation Amount (₹) *", "ದೇಣಿಗೆ ಮೊತ್ತ (₹) *")}</label>
                 <div className="flex flex-wrap gap-4 mb-4">
                   {["500", "1000", "5000", "10000"].map((amt) => (
                     <button
@@ -120,7 +142,7 @@ export default function DonationPage() {
                   <input
                     type="number"
                     name="customAmount"
-                    placeholder="Enter custom amount"
+                    placeholder={t("Enter custom amount", "ಕಸ್ಟಮ್ ಮೊತ್ತವನ್ನು ನಮೂದಿಸಿ")}
                     value={formData.customAmount}
                     onChange={(e) => setFormData({ ...formData, customAmount: e.target.value, amount: "" })}
                     className="w-full pl-8 pr-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none"
@@ -132,23 +154,23 @@ export default function DonationPage() {
               {/* Personal Info */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
-                  <input type="text" name="name" required value={formData.name} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none" placeholder="Your name" />
+                  <label className="block text-sm font-medium text-gray-700 mb-2">{t("Full Name *", "ಪೂರ್ಣ ಹೆಸರು *")}</label>
+                  <input type="text" name="name" required value={formData.name} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none" placeholder={t("Your name", "ನಿಮ್ಮ ಹೆಸರು")} />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">{t("Phone Number *", "ದೂರವಾಣಿ ಸಂಖ್ಯೆ *")}</label>
                   <input type="tel" name="phone" required value={formData.phone} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none" placeholder="+91" />
                 </div>
               </div>
               
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Email Address (Optional)</label>
-                <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none" placeholder="For tax receipt" />
+                <label className="block text-sm font-medium text-gray-700 mb-2">{t("Email Address (Optional)", "ಇಮೇಲ್ ವಿಳಾಸ (ಐಚ್ಛಿಕ)")}</label>
+                <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-[var(--color-saffron)] focus:border-[var(--color-saffron)] outline-none" placeholder={t("For tax receipt", "ತೆರಿಗೆ ರಸೀದಿಗಾಗಿ")} />
               </div>
 
               <div className="pt-6">
                 <Button type="submit" variant="primary" className="w-full py-4 text-lg shadow-xl flex items-center justify-center gap-3">
-                  Donate Securely
+                  {t("Donate Securely", "ಸುರಕ್ಷಿತವಾಗಿ ದೇಣಿಗೆ ನೀಡಿ")}
                   <span>➔</span>
                 </Button>
               </div>

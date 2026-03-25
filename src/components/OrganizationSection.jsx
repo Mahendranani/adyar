@@ -1,41 +1,44 @@
 "use client";
 import Image from "next/image";
-
-const members = [
-  {
-    name: "name",
-    designation: "Managing Trustee",
-    image: "/images/org-1.png" // Placeholder path
-  },
-  {
-    name: "name",
-    designation: "President",
-    image: "/images/org-2.png"
-  },
-  {
-    name: "name",
-    designation: "Secretary",
-    image: "/images/org-3.png"
-  },
-  {
-    name: "name",
-    designation: "Treasurer",
-    image: "/images/org-4.png"
-  },
-  {
-    name: "name",
-    designation: "Trustee",
-    image: "/images/org-5.png"
-  }
-];
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function OrganizationSection() {
+  const { t } = useLanguage();
+
+  const members = [
+    {
+      name: t("Sri K. Rama Bhat", "ಶ್ರೀ ಕೆ. ರಾಮ ಭಟ್"),
+      designation: t("Managing Trustee", "ವ್ಯವಸ್ಥಾಪಕ ಟ್ರಸ್ಟಿ"),
+      image: "/images/org-1.png"
+    },
+    {
+      name: t("Sri M. Narayana Shetty", "ಶ್ರೀ ಎಂ. ನಾರಾಯಣ ಶೆಟ್ಟಿ"),
+      designation: t("President", "ಅಧ್ಯಕ್ಷರು"),
+      image: "/images/org-2.png"
+    },
+    {
+      name: t("Sri S. Vishwanath Hegde", "ಶ್ರೀ ಎಸ್. ವಿಶ್ವನಾಥ ಹೆಗ್ಡೆ"),
+      designation: t("Secretary", "ಕಾರ್ಯದರ್ಶಿ"),
+      image: "/images/org-3.png"
+    },
+    {
+      name: t("Sri P. Krishna Murthy", "ಶ್ರೀ ಪಿ. ಕೃಷ್ಣ ಮೂರ್ತಿ"),
+      designation: t("Treasurer", "ಖಜಾಂಚಿ"),
+      image: "/images/org-4.png"
+    },
+    {
+      name: t("Sri B. Raghuram Rao", "ಶ್ರೀ ಬಿ. ರಘುರಾಮ ರಾವ್"),
+      designation: t("Trustee", "ಟ್ರಸ್ಟಿ"),
+      image: "/images/org-5.png"
+    }
+  ];
+
   return (
     <section className="py-15 bg-white px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">Leadership</span>
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">Our Organization</h2>
+          <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">{t("Leadership", "ನೇತೃತ್ವ")}</span>
+          <h2 className="text-3xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">{t("Our Organization", "ನಮ್ಮ ಸಂಸ್ಥೆ")}</h2>
           <div className="w-24 h-1 bg-[var(--color-gold)] mx-auto"></div>
         </div>
 
@@ -49,7 +52,6 @@ export default function OrganizationSection() {
                   fill
                   className="object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100"
                   onError={(e) => {
-                    // Fallback to a generic image if the generation hasn't completed or fails
                     e.target.src = "/images/1.jpeg";
                   }}
                 />

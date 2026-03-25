@@ -2,8 +2,10 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Navbar() {
+  const { language, toggleLanguage, t } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -17,16 +19,16 @@ export default function Navbar() {
   }, []);
 
   const leftLinks = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/#about" },
-    { name: "Poojas & Sevas", href: "/poojas" },
+    { name: t("Home", "ಮುಖಪುಟ"), href: "/" },
+    { name: t("History", "ಇತಿಹಾಸ"), href: "/history" },
+    { name: t("Poojas & Sevas", "ಸೇವೆಗಳು"), href: "/poojas" },
   ];
 
   const rightLinks = [
-    { name: "Festivals", href: "/#festivals" },
-    { name: "Gallery", href: "/gallery" },
-    { name: "Donation", href: "/donation" },
-    { name: "Contact", href: "/contact" },
+    { name: t("Festivals", "ಹಬ್ಬಗಳು"), href: "/#festivals" },
+    { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ"), href: "/gallery" },
+    { name: t("Donation", "ದೇಣಿಗೆ"), href: "/donation" },
+    { name: t("Contact", "ಸಂಪರ್ಕ"), href: "/contact" },
   ];
 
   const allLinks = [...leftLinks, ...rightLinks];
@@ -81,7 +83,7 @@ export default function Navbar() {
                 ॐ
               </div>
               <span className="text-xl md:text-2xl font-serif font-bold tracking-wider mt-1 text-center leading-none uppercase">
-                Veeranjaneya
+                {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ")}
               </span>
             </Link>
           </div>
@@ -99,6 +101,30 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
+            
+            {/* Language Toggle Desktop */}
+            <button
+              onClick={toggleLanguage}
+              className="ml-4 px-3 py-1 rounded-full border border-[var(--color-saffron)] text-xs font-bold text-[var(--color-saffron)] hover:bg-[var(--color-saffron)] hover:text-white transition-all duration-300 flex items-center gap-1"
+            >
+              <span>{language === 'en' ? 'ಕನ್ನಡ' : 'ENGLISH'}</span>
+            </button>
+          </div>
+
+          {/* Language Toggle Mobile (Outside) */}
+          <div className="md:hidden flex items-center">
+            <button
+              onClick={toggleLanguage}
+              className="p-1 px-2 rounded-lg border border-[var(--color-saffron)]/30 text-[var(--color-saffron)] flex flex-col items-center leading-none"
+              aria-label="Switch Language"
+            >
+              <span className="text-[10px] font-bold mb-0.5">
+                {language === 'en' ? 'ಕನ್ನಡ' : 'ENG'}
+              </span>
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+              </svg>
+            </button>
           </div>
         </div>
       </div>
@@ -109,7 +135,7 @@ export default function Navbar() {
           isMobileMenuOpen ? "max-h-96 border-t border-gray-100" : "max-h-0"
         }`}
       >
-        <div className="flex flex-col px-4 py-4 space-y-4 text-center">
+        <div className="flex flex-col px-4 py-8 space-y-4 text-center">
           {allLinks.map((link) => (
             <Link
               key={link.name}

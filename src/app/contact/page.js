@@ -1,8 +1,10 @@
 "use client";
 import { useState } from "react";
 import Button from "@/components/ui/Button";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function ContactPage() {
+  const { t } = useLanguage();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -16,7 +18,8 @@ export default function ContactPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert("Message sent successfully! We will get back to you soon.");
+    alert(t("Message sent successfully! We will get back to you soon.",
+            "ಸಂದೇಶವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ! ನಾವು ಶೀಘ್ರದಲ್ಲೇ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತೇವೆ."));
     setFormData({ name: "", email: "", subject: "", message: "" });
   };
 
@@ -29,8 +32,8 @@ export default function ContactPage() {
         <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">Contact Us</h1>
-          <p className="text-lg text-white/90">We welcome your queries and suggestions.</p>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Contact Us", "ಸಂಪರ್ಕಿಸಿ")}</h1>
+          <p className="text-lg text-white/90">{t("We welcome your queries and suggestions.", "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸಲಹೆಗಳನ್ನು ನಾವು ಸ್ವಾಗತಿಸುತ್ತೇವೆ.")}</p>
         </div>
       </section>
 
@@ -40,18 +43,18 @@ export default function ContactPage() {
           
           {/* Left Side: Contact Info */}
           <div className="lg:w-1/3 bg-[var(--color-saffron)] p-10 md:p-14 border-r border-[var(--color-saffron)]/10">
-            <h2 className="text-3xl font-serif font-bold text-white mb-10">Get in Touch</h2>
+            <h2 className="text-3xl font-serif font-bold text-white mb-10">{t("Get in Touch", "ಸಂಪರ್ಕದಲ್ಲಿರಿ")}</h2>
             
             <div className="space-y-8">
               {/* Address */}
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Address</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Address", "ವಿಳಾಸ")}</h3>
                   <p className="text-white leading-relaxed">
-                    Adyar Sri Veeranjaneya Swamy Temple<br/>
-                    Adyar, Mangaluru,<br/>
-                    Karnataka – 575007
+                    {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ")}<br/>
+                    {t("Adyar, Mangaluru,", "ಅಡ್ಯಾರ್, ಮಂಗಳೂರು,")}<br/>
+                    {t("Karnataka – 575007", "ಕರ್ನಾಟಕ – 575007")}
                   </p>
                 </div>
               </div>
@@ -60,10 +63,10 @@ export default function ContactPage() {
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Temple Timings</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Temple Timings", "ದೇವಸ್ಥಾನದ ಸಮಯ")}</h3>
                   <p className="text-white leading-relaxed">
-                    Morning: 6:00 AM – 12:00 PM<br/>
-                    Evening: 5:00 PM – 8:30 PM
+                    {t("Morning: 6:00 AM – 12:00 PM", "ಬೆಳಿಗ್ಗೆ: 6:00 – 12:00")}<br/>
+                    {t("Evening: 5:00 PM – 8:30 PM", "ಸಂಜೆ: 5:00 – 8:30")}
                   </p>
                 </div>
               </div>
@@ -72,50 +75,50 @@ export default function ContactPage() {
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Contact Details</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Contact Details", "ಸಂಪರ್ಕ ವಿವರಗಳು")}</h3>
                   <p className="text-white leading-relaxed">
-                    Phone: +91 XXXXX XXXXX<br/>
-                    Email: info@veeranjaneyatemple.org
+                    {t("Phone:", "ದೂರವಾಣಿ:")} +91 XXXXX XXXXX<br/>
+                    {t("Email:", "ಇಮೇಲ್:")} info@veeranjaneyatemple.org
                   </p>
                 </div>
               </div>
             </div>
 
             {/* Social or extra decor */}
-            <div className="mt-16 pt-8 border-t border-gray-200">
-              <p className="text-sm italic text-gray-800 font-serif">"Om Sri Hanumate Namaha"</p>
+            <div className="mt-16 pt-8 border-t border-gray-200 text-center">
+              <p className="text-sm italic text-white font-serif">{t("\"Om Sri Hanumate Namaha\"", "\"ಓಂ ಶ್ರೀ ಹನುಮತೇ ನಮಃ\"")}</p>
             </div>
           </div>
 
           {/* Right Side: Form */}
           <div className="lg:w-2/3 p-10 md:p-14 bg-white">
-            <h2 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-8">Send Us a Message</h2>
+            <h2 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-8">{t("Send Us a Message", "ನಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ")}</h2>
             
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Your Name *</label>
-                  <input type="text" name="name" required value={formData.name} onChange={handleChange} className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all" placeholder="John Doe" />
+                  <label className="block text-sm font-medium text-gray-700 mb-2">{t("Your Name *", "ನಿಮ್ಮ ಹೆಸರು *")}</label>
+                  <input type="text" name="name" required value={formData.name} onChange={handleChange} className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all" placeholder={t("John Doe", "ನಿಮ್ಮ ಹೆಸರು")} />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">{t("Email Address *", "ಇಮೇಲ್ ವಿಳಾಸ *")}</label>
                   <input type="email" name="email" required value={formData.email} onChange={handleChange} className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all" placeholder="john@example.com" />
                 </div>
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Subject</label>
-                <input type="text" name="subject" value={formData.subject} onChange={handleChange} className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all" placeholder="How can we help you?" />
+                <label className="block text-sm font-medium text-gray-700 mb-2">{t("Subject", "ವಿಷಯ")}</label>
+                <input type="text" name="subject" value={formData.subject} onChange={handleChange} className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all" placeholder={t("How can we help you?", "ನಾವು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?")} />
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Message *</label>
-                <textarea name="message" required value={formData.message} onChange={handleChange} rows="5" className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all resize-none" placeholder="Write your message here..."></textarea>
+                <label className="block text-sm font-medium text-gray-700 mb-2">{t("Message *", "ಸಂದೇಶ *")}</label>
+                <textarea name="message" required value={formData.message} onChange={handleChange} rows="5" className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-[var(--color-saffron)] focus:border-transparent outline-none transition-all resize-none" placeholder={t("Write your message here...", "ನಿಮ್ಮ ಸಂದೇಶವನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ...")}></textarea>
               </div>
 
               <div className="pt-4">
                 <Button type="submit" variant="primary" className="px-8 py-3 text-base shadow-lg">
-                  Send Message
+                  {t("Send Message", "ಸಂದೇಶ ಕಳುಹಿಸಿ")}
                 </Button>
               </div>
             </form>

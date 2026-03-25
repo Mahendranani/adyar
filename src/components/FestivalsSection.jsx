@@ -1,11 +1,13 @@
 import Image from "next/image";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function FestivalsSection({ id = "festivals" }) {
+  const { t } = useLanguage();
   return (
     <section id={id} className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full scroll-mt-20">
       <div className="text-center mb-16">
-        <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">Our Traditions</span>
-        <h2 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">Festivals & Celebrations</h2>
+        <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">{t("Our Traditions", "ನಮ್ಮ ಸಂಪ್ರದಾಯಗಳು")}</span>
+        <h2 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">{t("Festivals & Celebrations", "ಹಬ್ಬಗಳು ಮತ್ತು ಉತ್ಸವಗಳು")}</h2>
         <div className="w-24 h-1 bg-[var(--color-saffron)] mx-auto"></div>
       </div>
 
@@ -15,9 +17,10 @@ export default function FestivalsSection({ id = "festivals" }) {
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-white"></div>
         </div>
         <div className="w-3/5 p-6 md:p-16 flex flex-col justify-center bg-white relative">
-          <h3 className="text-xl md:text-2xl font-bold text-[var(--color-text-dark)] mb-3 md:mb-4">The Horakanike Tradition</h3>
+          <h3 className="text-xl md:text-2xl font-bold text-[var(--color-text-dark)] mb-3 md:mb-4">{t("The Horakanike Tradition", "ಹೊರಕಾಣಿಕೆ ಪರಂಪರೆ")}</h3>
           <p className="text-gray-700 text-sm md:text-lg leading-relaxed">
-            The Horakanike tradition represents collective devotion where devotees offer items to support temple celebrations. This beautiful practice highlights the core values of unity and selfless service.
+            {t("The Horakanike tradition represents collective devotion where devotees offer items to support temple celebrations. This beautiful practice highlights the core values of unity and selfless service.",
+               "ಹೊರಕಾಣಿಕೆ ಸಂಪ್ರದಾಯವು ಸಾಮೂಹಿಕ ಭಕ್ತಿಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ, ಅಲ್ಲಿ ಭಕ್ತರು ದೇವಸ್ಥಾನದ ಸಂಭ್ರಮಕ್ಕೆ ವಸ್ತುಗಳನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ. ಈ ಸುಂದರ ಆಚರಣೆಯು ಏಕತೆ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯ ಮೌಲ್ಯವನ್ನು ತೋರಿಸುತ್ತದೆ.")}
           </p>
         </div>
       </div>
@@ -26,18 +29,21 @@ export default function FestivalsSection({ id = "festivals" }) {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
         {[
           {
-            title: "Hanuman Jayanti",
-            description: "The grandest celebration marking the birth of Lord Hanuman with flower decorations, bhajans, and special poojas.",
+            title: t("Hanuman Jayanti", "ಹನುಮ ಜಯಂತಿ"),
+            description: t("The grandest celebration marking the birth of Lord Hanuman with flower decorations, bhajans, and special poojas.",
+                           "ಪುಷ್ಪಾಲಂಕಾರ, ಭಜನೆ ಮತ್ತು ವಿಶೇಷ ಪೂಜೆಗಳೊಂದಿಗೆ ಭಗವಾನ್ ಹನುಮಂತನ ಜನ್ಮದಿನವನ್ನು ಆಚರಿಸುವ ಭವ್ಯ ಉತ್ಸವ."),
             image: "/images/3.jpeg"
           },
           {
-            title: "Horakanike Procession",
-            description: "A monumental event where devotees bring offerings in a grand procession with traditional music.",
+            title: t("Horakanike Procession", "ಹೊರಕಾಣಿಕೆ ಮೆರವಣಿಗೆ"),
+            description: t("A monumental event where devotees bring offerings in a grand procession with traditional music.",
+                           "ಭಕ್ತರು ಸಾಂಪ್ರದಾಯಿಕ ಮಂಗಳವಾದ್ಯಗಳೊಂದಿಗೆ ಹೊರಕಾಣಿಕೆ ವಸ್ತುಗಳನ್ನು ಭವ್ಯ ಮೆರವಣಿಗೆಯಲ್ಲಿ ತರುವ ಪ್ರಮುಖ ಘಟನೆ."),
             image: "/images/1.jpeg"
           },
           {
-            title: "Special Events",
-            description: "Monthly religious gatherings and auspicious celebrations bringing the community together.",
+            title: t("Special Events", "ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮಗಳು"),
+            description: t("Monthly religious gatherings and auspicious celebrations bringing the community together.",
+                           "ಸಮುದಾಯವನ್ನು ಒಂದುಗೂಡಿಸುವ ಮಾಸಿಕ ಧಾರ್ಮಿಕ ಕೂಟಗಳು ಮತ್ತು ಮಂಗಳಕರ ಆಚರಣೆಗಳು."),
             image: "/images/5.jpeg"
           }
         ].map((fest, idx) => (
