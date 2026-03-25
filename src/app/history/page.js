@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import OrganizationSection from "@/components/OrganizationSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function AboutPage() {
@@ -75,8 +74,6 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
-      <OrganizationSection />
     </div>
   );
 }

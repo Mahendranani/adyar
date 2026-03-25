@@ -48,7 +48,7 @@ export default function GalleryPage() {
         <div className="max-w-7xl mx-auto px-4 flex justify-center gap-8">
           <button
             onClick={() => setActiveTab("photos")}
-            className={`text-xl font-serif font-bold pb-2 px-4 transition-all ${
+            className={`text-xl font-medium pb-2 px-4 transition-all ${
               activeTab === "photos" 
                 ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]" 
                 : "text-gray-400 hover:text-gray-600"
@@ -58,7 +58,7 @@ export default function GalleryPage() {
           </button>
           <button
             onClick={() => setActiveTab("videos")}
-            className={`text-xl font-serif font-bold pb-2 px-4 transition-all ${
+            className={`text-xl font-medium pb-2 px-4 transition-all ${
               activeTab === "videos" 
                 ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]" 
                 : "text-gray-400 hover:text-gray-600"
