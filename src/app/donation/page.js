@@ -40,24 +40,24 @@ export default function DonationPage() {
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
           
           {/* Left Side: Information */}
-          <div className="lg:w-2/5 bg-[var(--color-text-dark)] p-10 text-white relative flex flex-col">
-            <div className="absolute top-0 right-0 opacity-10">
-              <Image src="/images/3.jpeg" alt="Temple Decor" width={300} height={300} className="object-cover" />
+          <div className="lg:w-2/5 bg-[var(--color-saffron)] p-10 text-white relative flex flex-col overflow-hidden">
+            <div className="absolute top-0 right-0 opacity-20 -mr-16 -mt-16">
+              <Image src="/images/3.jpeg" alt="Temple Decor" width={400} height={400} className="object-cover rounded-full" />
             </div>
             <div className="relative z-10 flex-grow">
-              <h3 className="text-2xl font-serif font-bold mb-8 text-[var(--color-gold)]">Why Donate?</h3>
+              <h3 className="text-2xl font-serif font-bold mb-8 text-white drop-shadow-sm">Why Donate?</h3>
               <ul className="space-y-6">
                 <li className="flex items-start">
-                  <span className="text-[var(--color-saffron)] mt-1 mr-4">✓</span>
-                  <p className="text-white/80"><strong className="text-white">General Donation:</strong> Supports daily poojas, maintenance, and temple staff welfare.</p>
+                  <span className="text-white mt-1 mr-4">✓</span>
+                  <p className="text-white/90"><strong className="text-white">General Donation:</strong> Supports daily poojas, maintenance, and temple staff welfare.</p>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-[var(--color-saffron)] mt-1 mr-4">✓</span>
-                  <p className="text-white/80"><strong className="text-white">Festival Sponsorship:</strong> Funds grand celebrations like Hanuman Jayanti and Horakanike.</p>
+                  <span className="text-white mt-1 mr-4">✓</span>
+                  <p className="text-white/90"><strong className="text-white">Festival Sponsorship:</strong> Funds grand celebrations like Hanuman Jayanti and Horakanike.</p>
                 </li>
                 <li className="flex items-start">
-                  <span className="text-[var(--color-saffron)] mt-1 mr-4">✓</span>
-                  <p className="text-white/80"><strong className="text-white">Annadanam:</strong> Contributes to feeding thousands of devotees visiting the temple.</p>
+                  <span className="text-white mt-1 mr-4">✓</span>
+                  <p className="text-white/90"><strong className="text-white">Annadanam:</strong> Contributes to feeding thousands of devotees visiting the temple.</p>
                 </li>
               </ul>
             </div>
@@ -104,7 +104,7 @@ export default function DonationPage() {
                       onClick={() => handleAmountClick(amt)}
                       className={`px-6 py-2 rounded-full border text-sm font-medium transition-colors ${
                         formData.amount === amt && !formData.customAmount
-                          ? "bg-[var(--color-text-dark)] text-white border-[var(--color-text-dark)]"
+                          ? "bg-[var(--color-saffron)] text-white border-[var(--color-saffron)]"
                           : "bg-white text-gray-700 border-gray-300 hover:border-gray-400"
                       }`}
                     >

@@ -18,12 +18,12 @@ export default function Navbar() {
 
   const leftLinks = [
     { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
+    { name: "About", href: "/#about" },
     { name: "Poojas & Sevas", href: "/poojas" },
   ];
 
   const rightLinks = [
-    { name: "Festivals", href: "/festivals" },
+    { name: "Festivals", href: "/#festivals" },
     { name: "Gallery", href: "/gallery" },
     { name: "Donation", href: "/donation" },
     { name: "Contact", href: "/contact" },
@@ -35,9 +35,8 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-[var(--color-text-dark)]/95 backdrop-blur-md shadow-lg py-3 text-white"
-          : "bg-[var(--color-text-dark)]/95 backdrop-blur-md shadow-lg py-3 text-white" 
-          // text-[var(--color-text-dark)
+          ? "bg-white/95 backdrop-blur-md shadow-lg py-3 text-[var(--color-text-dark)]"
+          : "bg-white/90 backdrop-blur-sm border-b border-[var(--color-saffron)]/10 py-4 text-[var(--color-text-dark)]"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

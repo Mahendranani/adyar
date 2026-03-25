@@ -24,12 +24,13 @@ export default function ContactPage() {
     <div className="flex flex-col min-h-screen pt-20">
       
       {/* Map Placeholder or Visual Banner */}
-      <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center">
+      <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
-        <div className="absolute inset-0 bg-[var(--color-text-dark)] opacity-90"></div>
+        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">Contact Us</h1>
-          <p className="text-lg text-[var(--color-light-cream)]">We welcome your queries and suggestions.</p>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">Contact Us</h1>
+          <p className="text-lg text-white/90">We welcome your queries and suggestions.</p>
         </div>
       </section>
 
@@ -113,7 +114,7 @@ export default function ContactPage() {
               </div>
 
               <div className="pt-4">
-                <Button type="submit" variant="secondary" className="px-8 py-3 text-base shadow-lg">
+                <Button type="submit" variant="primary" className="px-8 py-3 text-base shadow-lg">
                   Send Message
                 </Button>
               </div>

@@ -9,7 +9,7 @@ export default function GalleryPage() {
   const sections = [
     {
       title: "Daily Rituals",
-      icon: "🕯️",
+      icon: "",
       images: [
         "/images/1.jpeg",
         "/images/2.jpeg",

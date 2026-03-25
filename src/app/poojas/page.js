@@ -39,13 +39,13 @@ export default function PoojasPage() {
   return (
     <div className="flex flex-col min-h-screen pt-20">
       {/* Page Header */}
-      <section className="py-20 bg-[var(--color-text-dark)] text-center text-white relative">
+      <section className="py-20 bg-[var(--color-saffron)] text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)]/20 to-[var(--color-deep-red)]/20 mix-blend-overlay"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)]/40 to-[var(--color-deep-red)]/20 mix-blend-overlay"></div>
         </div>
         <div className="relative z-10">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4">Poojas & Sevas</h1>
-          <p className="text-lg text-[var(--color-light-cream)] max-w-2xl mx-auto">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4 drop-shadow-md">Poojas & Sevas</h1>
+          <p className="text-lg text-white/90 max-w-2xl mx-auto">
             Participate in the divine rituals and seek the blessings of Lord Veeranjaneya.
           </p>
         </div>
@@ -100,15 +100,15 @@ export default function PoojasPage() {
           <div className="grid grid-cols-1 md:grid-cols-5">
             
             {/* Form Left Side - Decorative */}
-            <div className="md:col-span-2 bg-[var(--color-text-dark)] p-10 text-white flex flex-col justify-center relative">
-              <div className="absolute top-0 right-0 opacity-10 text-9xl">🕉️</div>
-              <h3 className="text-3xl font-serif font-bold mb-4 z-10">Book Your Seva Online</h3>
-              <p className="text-white/80 leading-relaxed mb-8 z-10">
+            <div className="md:col-span-2 bg-[var(--color-saffron)] p-10 text-white flex flex-col justify-center relative overflow-hidden">
+              <div className="absolute top-0 right-0 opacity-20 text-9xl -mr-8 -mt-8">🕉️</div>
+              <h3 className="text-3xl font-serif font-bold mb-4 z-10 drop-shadow-sm">Book Your Seva Online</h3>
+              <p className="text-white/90 leading-relaxed mb-8 z-10">
                 Participate in temple rituals conveniently by booking your offering online. Fill in your details and select your desired seva.
               </p>
               <div className="mt-auto z-10">
-                <p className="text-sm text-[var(--color-gold)] mb-1">Need help?</p>
-                <p className="font-semibold">+91 XXXXX XXXXX</p>
+                <p className="text-sm text-white/70 mb-1">Need help?</p>
+                <p className="font-semibold text-lg">+91 XXXXX XXXXX</p>
               </div>
             </div>
 
