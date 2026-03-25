@@ -1,4 +1,5 @@
 import Image from "next/image";
+import OrganizationSection from "@/components/OrganizationSection";
 
 export const metadata = {
   title: "About Us | Adyar Sri Veeranjaneya Swamy Temple",
@@ -71,6 +72,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <OrganizationSection />
     </div>
   );
 }

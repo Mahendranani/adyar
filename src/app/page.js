@@ -2,6 +2,7 @@ import Image from "next/image";
 import Button from "@/components/ui/Button";
 import AboutSection from "@/components/AboutSection";
 import FestivalsSection from "@/components/FestivalsSection";
+import OrganizationSection from "@/components/OrganizationSection";
 
 export default function Home() {
   return (
@@ -17,7 +18,7 @@ export default function Home() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70 mix-blend-multiply"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/50 mix-blend-multiply"></div>
         </div>
 
         {/* Hero Content */}
@@ -33,11 +34,8 @@ export default function Home() {
             <Button href="/poojas" variant="primary">
               Book Seva
             </Button>
-            <Button href="/donation" variant="gold">
+            <Button href="/donation" variant="outline" className="bg-black/20 backdrop-blur-sm border-white hover:bg-transparent text-white hover:text-[var(--color-text-dark)] hover:border-white">
               Make a Donation
-            </Button>
-            <Button href="/#about" variant="outline" className="bg-black/20 backdrop-blur-sm border-white text-white hover:bg-white hover:text-[var(--color-text-dark)] hover:border-white">
-              Plan Your Visit
             </Button>
           </div>
         </div>
@@ -47,7 +45,7 @@ export default function Home() {
       </section>
 
       {/* Intro Section - based on the provided template layout */}
-      <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
+      {/* <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
           <div>
             <span className="text-[var(--color-saffron)] uppercase text-sm font-bold mb-4 block">Welcome</span>
@@ -61,14 +59,14 @@ export default function Home() {
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Highlights Cards Section */}
-      <section className="py-16 bg-white relative border-t border-gray-100 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+      {/* <section className="py-16 bg-white relative border-t border-gray-100 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10"> */}
           
           {/* Desktop Grid Layout (Hidden on Mobile) */}
-          <div className="hidden md:grid md:grid-cols-3 gap-8 md:-mt-32">
+          {/* <div className="hidden md:grid md:grid-cols-3 gap-8 md:-mt-32">
             {[
               { title: "Daily Poojas", img: "/images/1.jpeg", border: "border-[var(--color-saffron)]", desc: "Daily poojas and sevas conducted as per tradition, maintaining the spiritual sanctity and divine discipline of the temple." },
               { title: "Special Events", img: "/images/5.jpeg", border: "border-[var(--color-deep-red)]", desc: "Special religious events and magnificent festival celebrations bringing communities together in devotion." },
@@ -82,10 +80,10 @@ export default function Home() {
                 <p className="text-gray-600 leading-relaxed">{card.desc}</p>
               </div>
             ))}
-          </div>
+          </div> */}
 
           {/* Mobile Moving Marquee Layout (Hidden on Desktop) */}
-          <div className="md:hidden relative -mt-10 overflow-hidden">
+          {/* <div className="md:hidden relative -mt-10 overflow-hidden">
             <div className="animate-marquee flex gap-4 py-8">
               {[...Array(2)].map((_, i) => (
                 <div key={i} className="flex gap-4">
@@ -94,23 +92,24 @@ export default function Home() {
                     { title: "Special Events", img: "/images/5.jpeg", border: "border-[var(--color-deep-red)]", desc: "Special religious events and festival celebrations bringing communities together." },
                     { title: "Get Involved", img: "/images/9.jpeg", border: "border-[var(--color-gold)]", desc: "Meaningful opportunities for devotees to participate through sacred offerings." }
                   ].map((card, idx) => (
-                    <div key={idx} className={`min-w-[70vw] bg-white p-6 shadow-xl border-t-4 ${card.border} text-center flex flex-col items-center rounded-xl`}>
-                      <div className="relative w-full h-32 mb-4 overflow-hidden rounded-lg">
+                    <div key={idx} className={`w-[300px] flex-shrink-0 bg-white p-6 shadow-xl border-t-4 ${card.border} text-center flex flex-col items-center rounded-xl`}>
+                      <div className="relative w-full h-40 mb-4 overflow-hidden rounded-lg">
                         <Image src={card.img} alt={card.title} fill className="object-cover" />
                       </div>
-                      <h3 className="text-lg font-serif font-bold mb-2 text-[var(--color-text-dark)]">{card.title}</h3>
-                      <p className="text-sm text-gray-600 leading-snug">{card.desc}</p>
+                      <h3 className="text-xl font-serif font-bold mb-2 text-[var(--color-text-dark)]">{card.title}</h3>
+                      <p className="text-sm text-gray-600 leading-relaxed">{card.desc}</p>
                     </div>
                   ))}
                 </div>
               ))}
             </div>
-          </div>
+          </div> */}
 
-        </div>
-      </section>
+        {/* </div>
+      </section> */}
 
       <AboutSection />
+      <OrganizationSection />
       <FestivalsSection />
     </div>
   );

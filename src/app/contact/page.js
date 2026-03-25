@@ -35,12 +35,12 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Content */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full -mt-16">
+      <section className="py-20 mt-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full -mt-16">
         <div className="bg-white rounded-xl shadow-2xl overflow-hidden flex flex-col lg:flex-row border border-gray-100 relative z-20">
           
           {/* Left Side: Contact Info */}
-          <div className="lg:w-1/3 bg-[var(--color-light-cream)] p-10 md:p-14 border-r border-[var(--color-saffron)]/10">
-            <h2 className="text-3xl font-serif font-bold text-[var(--color-text-dark)] mb-10">Get in Touch</h2>
+          <div className="lg:w-1/3 bg-[var(--color-saffron)] p-10 md:p-14 border-r border-[var(--color-saffron)]/10">
+            <h2 className="text-3xl font-serif font-bold text-white mb-10">Get in Touch</h2>
             
             <div className="space-y-8">
               {/* Address */}
@@ -48,7 +48,7 @@ export default function ContactPage() {
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Address</h3>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-white leading-relaxed">
                     Adyar Sri Veeranjaneya Swamy Temple<br/>
                     Adyar, Mangaluru,<br/>
                     Karnataka – 575007
@@ -61,7 +61,7 @@ export default function ContactPage() {
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Temple Timings</h3>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-white leading-relaxed">
                     Morning: 6:00 AM – 12:00 PM<br/>
                     Evening: 5:00 PM – 8:30 PM
                   </p>
@@ -73,7 +73,7 @@ export default function ContactPage() {
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
                   <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">Contact Details</h3>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-white leading-relaxed">
                     Phone: +91 XXXXX XXXXX<br/>
                     Email: info@veeranjaneyatemple.org
                   </p>
@@ -83,7 +83,7 @@ export default function ContactPage() {
 
             {/* Social or extra decor */}
             <div className="mt-16 pt-8 border-t border-gray-200">
-              <p className="text-sm italic text-gray-500 font-serif">"Om Sri Hanumate Namaha"</p>
+              <p className="text-sm italic text-gray-800 font-serif">"Om Sri Hanumate Namaha"</p>
             </div>
           </div>
 

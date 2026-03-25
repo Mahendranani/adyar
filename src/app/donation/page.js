@@ -29,22 +29,25 @@ export default function DonationPage() {
 
   return (
     <div className="flex flex-col min-h-screen pt-20 bg-gray-50">
-      <section className="py-20 text-center px-4">
-        <h1 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">Support the Temple</h1>
-        <p className="text-lg text-gray-700 max-w-2xl mx-auto leading-relaxed">
-          Donations help sustain temple operations, rituals, festivals, and community services. Your generous contribution ensures the continuation of our sacred traditions.
-        </p>
-      </section>
+        <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
+        {/* Simulating a map visual or hero image depending on available setup */}
+        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">Support the Temple</h1>
+          <p className="text-lg text-white/90">Donations help sustain temple operations, rituals, festivals, and community services. Your generous contribution ensures the continuation of our sacred traditions.</p>
+        </div>
+        </section>
 
       <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full mb-20">
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
           
           {/* Left Side: Information */}
           <div className="lg:w-2/5 bg-[var(--color-saffron)] p-10 text-white relative flex flex-col overflow-hidden">
-            <div className="absolute top-0 right-0 opacity-20 -mr-16 -mt-16">
+            <div className="absolute top-0 right-0 opacity-40 -mr-16 -mt-16">
               <Image src="/images/3.jpeg" alt="Temple Decor" width={400} height={400} className="object-cover rounded-full" />
             </div>
-            <div className="relative z-10 flex-grow">
+            <div className="relative z-10 flex-grow pt-80">
               <h3 className="text-2xl font-serif font-bold mb-8 text-white drop-shadow-sm">Why Donate?</h3>
               <ul className="space-y-6">
                 <li className="flex items-start">

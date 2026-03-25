@@ -28,9 +28,9 @@ export default function AboutSection({ id = "about" }) {
       </section>
 
       {/* Spiritual Importance Section */}
-      <section className="py-24 bg-[var(--color-light-cream)] border-y border-[var(--color-saffron)]/10 px-4 sm:px-6 lg:px-8">
+      <section className=" bg-[var(--color-light-cream)] mb-10 border-y border-[var(--color-saffron)]/10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-[var(--color-text-dark)] mb-8">Spiritual Importance</h2>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-[var(--color-text-dark)] mb-8 py-8">Spiritual Importance</h2>
           <p className="text-xl md:text-2xl text-[var(--color-deep-red)] font-serif italic leading-relaxed mb-16 max-w-3xl mx-auto">
             "Lord Veeranjaneya represents strength, devotion, discipline, and protection."
           </p>
