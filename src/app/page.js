@@ -12,25 +12,29 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-screen min-h-[600px] flex items-center justify-center">
-        {/* Background Image with Overlay */}
+      <section className="relative h-[100vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+        {/* Background Image with Masked Blend */}
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/images/1.jpeg"
-            alt="Temple Background"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/50 mix-blend-multiply"></div>
+          <div className="absolute inset-0 [mask-image:linear-gradient(to_bottom,black_85%,transparent)]">
+            <Image
+              src="/images/6.jpeg"
+              alt="Temple Background"
+              fill
+              className="object-cover object-center"
+              priority
+            />
+          </div>
+          {/* Layered Overlays for Text Contrast and Vibrancy */}
+          <div className="absolute inset-0 bg-[var(--color-saffron)]/10 mix-blend-overlay z-10"></div>
+          <div className="absolute inset-0 bg-black/30 z-10"></div>
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 text-center px-4 max-w-5xl mx-auto mt-20">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-6 drop-shadow-lg">
+        <div className="relative z-20 text-center px-4 max-w-5xl mx-auto mt-32 md:mt-40">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-8 drop-shadow-2xl">
             {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ")}
           </h1>
-          <p className="text-lg md:text-2xl text-[var(--color-light-cream)] mb-12 font-medium tracking-wide drop-shadow-md max-w-3xl mx-auto">
+          <p className="text-lg md:text-2xl text-[var(--color-light-cream)] mb-12 font-medium drop-shadow-md max-w-3xl mx-auto">
             {t("A Sacred Center of Devotion, Strength, and Spiritual Harmony", "ಭಕ್ತಿ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಮರಸ್ಯದ ಪವಿತ್ರ ಕೇಂದ್ರ")}
           </p>
           
