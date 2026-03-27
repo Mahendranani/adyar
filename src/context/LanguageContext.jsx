@@ -13,13 +13,22 @@ export const LanguageProvider = ({ children }) => {
     }
   }, []);
 
-  const toggleLanguage = () => {
-    const newLang = language === 'en' ? 'kn' : 'en';
-    setLanguage(newLang);
-    localStorage.setItem('language', newLang);
+  const toggleLanguage = (lang) => {
+    if (lang) {
+      setLanguage(lang);
+      localStorage.setItem('language', lang);
+    } else {
+      const nextLang = language === 'en' ? 'kn' : language === 'kn' ? 'hi' : 'en';
+      setLanguage(nextLang);
+      localStorage.setItem('language', nextLang);
+    }
   };
 
-  const t = (en, kn) => (language === 'en' ? en : kn);
+  const t = (en, kn, hi) => {
+    if (language === 'kn') return kn || en;
+    if (language === 'hi') return hi || en;
+    return en;
+  };
 
   return (
     <LanguageContext.Provider value={{ language, toggleLanguage, t }}>

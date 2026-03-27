@@ -19,16 +19,17 @@ export default function Navbar() {
   }, []);
 
   const leftLinks = [
-    { name: t("Home", "ಮುಖಪುಟ"), href: "/" },
-    { name: t("History", "ಇತಿಹಾಸ"), href: "/history" },
-    { name: t("Poojas & Sevas", "ಸೇವೆಗಳು"), href: "/poojas" },
+    { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
+    { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
+    { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
+    { name: t("Festivals", "ಹಬ್ಬಗಳು", "त्यौहार"), href: "/#festivals" },
   ];
 
   const rightLinks = [
-    { name: t("Festivals", "ಹಬ್ಬಗಳು"), href: "/#festivals" },
-    { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ"), href: "/gallery" },
-    { name: t("Donation", "ದೇಣಿಗೆ"), href: "/donation" },
-    { name: t("Contact", "ಸಂಪರ್ಕ"), href: "/contact" },
+    { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
+    { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
+    { name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact" },
+    { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
   ];
 
   const allLinks = [...leftLinks, ...rightLinks];
@@ -83,7 +84,7 @@ export default function Navbar() {
                 ॐ
               </div>
               <span className="text-xl md:text-2xl font-serif font-bold tracking-wider mt-1 text-center leading-none uppercase">
-                {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ")}
+                {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}
               </span>
             </Link>
           </div>
@@ -103,28 +104,40 @@ export default function Navbar() {
             ))}
             
             {/* Language Toggle Desktop */}
-            <button
-              onClick={toggleLanguage}
-              className="ml-4 px-3 py-1 rounded-full border border-[var(--color-saffron)] text-xs font-bold text-[var(--color-saffron)] hover:bg-[var(--color-saffron)] hover:text-white transition-all duration-300 flex items-center gap-1"
-            >
-              <span>{language === 'en' ? 'ಕನ್ನಡ' : 'ENGLISH'}</span>
-            </button>
+            <div className="ml-4 flex bg-gray-100/50 rounded-full p-1 border border-[var(--color-saffron)]/10">
+              {['en', 'kn', 'hi'].map((lang) => (
+                <button
+                  key={lang}
+                  onClick={() => toggleLanguage(lang)}
+                  className={`px-3 py-1 rounded-full text-[10px] font-bold transition-all duration-300 ${
+                    language === lang
+                      ? "bg-[var(--color-saffron)] text-white shadow-md scale-105"
+                      : "text-gray-500 hover:text-[var(--color-saffron)]"
+                  }`}
+                >
+                  {lang.toUpperCase()}
+                </button>
+              ))}
+            </div>
           </div>
 
           {/* Language Toggle Mobile (Outside) */}
-          <div className="md:hidden flex items-center">
-            <button
-              onClick={toggleLanguage}
-              className="p-1 px-2 rounded-lg border border-[var(--color-saffron)]/30 text-[var(--color-saffron)] flex flex-col items-center leading-none"
-              aria-label="Switch Language"
-            >
-              <span className="text-[10px] font-bold mb-0.5">
-                {language === 'en' ? 'ಕನ್ನಡ' : 'ENG'}
-              </span>
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
-              </svg>
-            </button>
+          <div className="md:hidden flex items-center ml-2">
+            <div className="flex bg-gray-100/50 rounded-full p-0.5 border border-[var(--color-saffron)]/10">
+              {['en', 'kn', 'hi'].map((lang) => (
+                <button
+                  key={lang}
+                  onClick={() => toggleLanguage(lang)}
+                  className={`px-2 py-1 rounded-full text-[9px] font-bold transition-all duration-300 ${
+                    language === lang
+                      ? "bg-[var(--color-saffron)] text-white shadow-md"
+                      : "text-gray-500"
+                  }`}
+                >
+                  {lang.toUpperCase()}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>

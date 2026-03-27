@@ -14,10 +14,9 @@ export default function GalleryPage() {
   ];
 
   const videos = [
-    { title: t("Temple Festival 2024", "ದೇವಸ್ಥಾನದ ಉತ್ಸವ 2024"), thumb: "/images/1.jpeg", duration: "5:30" },
-    { title: t("Annual Horakanike", "ವಾರ್ಷಿಕ ಹೊರಕಾಣಿಕೆ"), thumb: "/images/7.jpeg", duration: "8:15" },
-    { title: t("Daily Pooja Highlights", "ದಿನನಿತ್ಯದ ಪೂಜೆ ವಿಶೇಷಗಳು"), thumb: "/images/2.jpeg", duration: "3:45" },
-    { title: t("Hanuman Jayanti Celebration", "ಹನುಮ ಜಯಂತಿ ಆಚರಣೆ"), thumb: "/images/3.jpeg", duration: "12:00" },
+    "videos/temple-video-1.mp4",
+    "videos/temple-video-2.mp4",
+    "videos/temple-video-3.mp4",
   ];
 
   return (
@@ -35,10 +34,11 @@ export default function GalleryPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-60"></div>
         </div>
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ")}</h1>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ", "मंदिर गैलरी")}</h1>
           <p className="text-lg text-white max-w-2xl mx-auto">
             {t("A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.",
-              "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.")}
+              "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.",
+              "हमारे आध्यात्मिक घर के पवित्र क्षणों, भव्य उत्सवों और सुंदर वास्तुकला की एक दृश्य यात्रा।")}
           </p>  
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function GalleryPage() {
                 : "text-gray-400 hover:text-gray-600"
             }`}
           >
-            {t("Photos", "ಚಿತ್ರಗಳು")}
+            {t("Photos", "ಚಿತ್ರಗಳು", "तस्वीरें")}
           </button>
           <button
             onClick={() => setActiveTab("videos")}
@@ -64,7 +64,7 @@ export default function GalleryPage() {
                 : "text-gray-400 hover:text-gray-600"
             }`}
           >
-            {t("Videos", "ವೀಡಿಯೊಗಳು")}
+            {t("Videos", "ವೀಡಿಯೊಗಳು", "वीडियो")}
           </button>
         </div>
       </section>
@@ -83,7 +83,7 @@ export default function GalleryPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                   <span className="text-white font-medium tracking-wider uppercase text-sm border-b border-[var(--color-gold)] pb-1">
-                    {t("View full", "ಪೂರ್ತಿ ನೋಡಿ")}
+                    {t("View full", "ಪೂರ್ತಿ ನೋಡಿ", "पूरा देखें")}
                   </span>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function GalleryPage() {
             {videos.map((video, idx) => (
               <div key={idx} className="group flex flex-col space-y-4">
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-xl border-2 border-white group-hover:border-[var(--color-saffron)] transition-all cursor-pointer">
-                  <Image
+                  <video
                     src={video.thumb}
                     alt={video.title}
                     fill

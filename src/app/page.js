@@ -32,18 +32,18 @@ export default function Home() {
         {/* Hero Content */}
         <div className="relative z-20 text-center px-4 max-w-5xl mx-auto mt-32 md:mt-40">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-8 drop-shadow-2xl">
-            {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ")}
+            {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ", "अड्यार श्री वीरान्जनेय स्वामी मंदिर")}
           </h1>
           <p className="text-lg md:text-2xl text-[var(--color-light-cream)] mb-12 font-medium drop-shadow-md max-w-3xl mx-auto">
-            {t("A Sacred Center of Devotion, Strength, and Spiritual Harmony", "ಭಕ್ತಿ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಮರಸ್ಯದ ಪವಿತ್ರ ಕೇಂದ್ರ")}
+            {t("A Sacred Center of Devotion, Strength, and Spiritual Harmony", "ಭಕ್ತಿ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಮರಸ್ಯದ ಪವಿತ್ರ ಕೇಂದ್ರ", "भक्ति, शक्ति और आध्यात्मिक सद्भाव का एक पवित्र केंद्र")}
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <Button href="/poojas" variant="primary">
-              {t("Book Seva", "ಸೇವೆ ಬುಕ್ ಮಾಡಿ")}
+              {t("Book Seva", "ಸೇವೆ ಬುಕ್ ಮಾಡಿ", "सेवा बुक करें")}
             </Button>
             <Button href="/donation" variant="outline" className="bg-black/20 backdrop-blur-sm border-white hover:bg-transparent text-white hover:text-[var(--color-text-dark)] hover:border-white">
-              {t("Make a Donation", "ದೇಣಿಗೆ ನೀಡಿ")}
+              {t("Make a Donation", "ದೇಣಿಗೆ ನೀಡಿ", "दान करें")}
             </Button>
           </div>
         </div>
