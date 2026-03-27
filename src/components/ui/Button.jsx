@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export default function Button({ children, href, variant = 'primary', className = '', ...props }) {
-  const baseStyle = "inline-flex items-center justify-center px-6 py-3 text-sm font-medium tracking-wider uppercase transition-all duration-300 rounded";
+  const baseStyle = "inline-flex items-center justify-center px-6 py-3 text-sm font-medium uppercase transition-all duration-300 rounded";
   
   const variants = {
     primary: "bg-[var(--color-saffron)] text-white hover:bg-[var(--color-saffron-light)] shadow-md hover:shadow-lg transform hover:-translate-y-0.5",

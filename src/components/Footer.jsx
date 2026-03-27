@@ -15,7 +15,7 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start space-y-4">
             <div className="flex items-center space-x-3 text-[var(--color-saffron)]">
               <span className="text-3xl">ॐ</span>
-              <span className="text-xl font-serif font-bold uppercase tracking-widest text-[var(--color-text-dark)]">{t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}</span>
+              <span className="text-xl font-serif font-bold uppercase  text-[var(--color-text-dark)]">{t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}</span>
             </div>
             <p className="text-sm leading-relaxed max-w-sm">
               {t("Adyar Sri Veeranjaneya Swamy Temple is a well-established religious institution committed to preserving spiritual values, cultural practices, and community engagement.",
@@ -26,7 +26,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div className="flex flex-col space-y-4">
-            <h3 className="text-lg font-serif font-semibold text-[var(--color-saffron)] uppercase tracking-wider">{t("Quick Links", "ತ್ವರಿತ ಕೊಂಡಿಗಳು", "त्वरित लिंक")}</h3>
+            <h3 className="text-lg font-serif font-semibold text-[var(--color-saffron)] uppercase">{t("Quick Links", "ತ್ವರಿತ ಕೊಂಡಿಗಳು", "त्वरित लिंक")}</h3>
             <div className="grid grid-cols-2 gap-2 text-sm">
               <Link href="/history" className="hover:text-[var(--color-saffron)] transition-colors">{t("History", "ಇತಿಹಾಸ", "इतिहास")}</Link>
               <Link href="/poojas" className="hover:text-[var(--color-saffron)] transition-colors">{t("Poojas & Sevas", "ಪೂಜೆಗಳು ಮತ್ತು ಸೇವೆಗಳು", "पूजा और सेवा")}</Link>
@@ -39,7 +39,7 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div className="flex flex-col space-y-4">
-            <h3 className="text-lg font-serif font-semibold text-[var(--color-saffron)] uppercase tracking-wider">{t("Contact Us", "ಸಂಪರ್ಕಿಸಿ", "संपर्क करें")}</h3>
+            <h3 className="text-lg font-serif font-semibold text-[var(--color-saffron)] uppercase">{t("Contact Us", "ಸಂಪರ್ಕಿಸಿ", "संपर्क करें")}</h3>
             <div className="text-sm space-y-2">
               <p>{t("Adyar, Mangaluru,", "ಅಡ್ಯಾರ್, ಮಂಗಳೂರು,", "अड्यार, मंगलुरु,")}<br/>{t("Karnataka – 575007", "ಕರ್ನಾಟಕ – 575007", "कर्नाटक – 575007")}</p>
               <p className="pt-2 text-[var(--color-saffron)] font-medium">{t("Timings", "ಸಮಯ", "समय")}</p>

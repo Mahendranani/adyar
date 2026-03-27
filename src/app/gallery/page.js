@@ -14,9 +14,18 @@ export default function GalleryPage() {
   ];
 
   const videos = [
-    "videos/temple-video-1.mp4",
-    "videos/temple-video-2.mp4",
-    "videos/temple-video-3.mp4",
+    { 
+      src: "/videos/temple-video-1.mp4", 
+      title: { en: "Temple Overview", kn: "ದೇವಸ್ಥಾನದ ಅವಲೋಕನ", hi: "मंदिर का अवलोकन" },
+    },
+    { 
+      src: "/videos/temple-video-2.mp4", 
+      title: { en: "Festival Highlights", kn: "ಉತ್ಸವದ ಪ್ರಮುಖ ಕ್ಷಣಗಳು", hi: " उत्सव की मुख्य झलकियाँ" },
+    },
+    { 
+      src: "/videos/temple-video-3.mp4", 
+      title: { en: "Spiritual Atmosphere", kn: "ಆಧ್ಯಾತ್ಮಿಕ ವಾತಾವರಣ", hi: "आध्यात्मिक वातावरण" },
+    },
   ];
 
   return (
@@ -82,7 +91,7 @@ export default function GalleryPage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                  <span className="text-white font-medium tracking-wider uppercase text-sm border-b border-[var(--color-gold)] pb-1">
+                  <span className="text-white font-medium  uppercase text-sm border-b border-[var(--color-gold)] pb-1">
                     {t("View full", "ಪೂರ್ತಿ ನೋಡಿ", "पूरा देखें")}
                   </span>
                 </div>
@@ -95,24 +104,18 @@ export default function GalleryPage() {
               <div key={idx} className="group flex flex-col space-y-4">
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-xl border-2 border-white group-hover:border-[var(--color-saffron)] transition-all cursor-pointer">
                   <video
-                    src={video.thumb}
-                    alt={video.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    src={video.src}
+                    poster={video.poster}
+                    controls
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  {/* Play Button Overlay */}
-                  <div className="absolute inset-0 flex items-center justify-center bg-black/30 group-hover:bg-black/40 transition-colors">
-                    <div className="w-20 h-20 bg-[var(--color-saffron)] rounded-full flex items-center justify-center shadow-2xl scale-90 group-hover:scale-100 transition-transform">
-                      <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
-                    </div>
-                  </div>
                   {/* Duration Badge */}
-                  <div className="absolute bottom-4 right-4 bg-black/70 text-white text-xs px-2 py-1 rounded-md font-medium">
+                  <div className="absolute bottom-4 right-4 bg-black/70 text-white text-xs px-2 py-1 rounded-md font-medium z-10">
                     {video.duration}
                   </div>
                 </div>
                 <h3 className="text-xl font-serif font-bold text-[var(--color-text-dark)] group-hover:text-[var(--color-saffron)] transition-colors">
-                  {video.title}
+                  {t(video.title.en, video.title.kn, video.title.hi)}
                 </h3>
               </div>
             ))}

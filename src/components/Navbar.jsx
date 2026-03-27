@@ -21,6 +21,7 @@ export default function Navbar() {
   const leftLinks = [
     { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
     { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
+    { name: t("Discover", "ಶೋಧಿಸಿ", "खोजें"), href: "/discover" },
     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
     { name: t("Festivals", "ಹಬ್ಬಗಳು", "त्यौहार"), href: "/#festivals" },
   ];
@@ -42,7 +43,7 @@ export default function Navbar() {
           : "bg-white/90 backdrop-blur-sm border-b border-[var(--color-saffron)]/10 py-4 text-[var(--color-text-dark)]"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-10xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between md:justify-center items-center">
           
           {/* Mobile Menu Button */}
@@ -68,7 +69,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className={`text-sm tracking-wide uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
+                className={`text-sm uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
                   pathname === link.href ? "text-[var(--color-saffron)]" : ""
                 }`}
               >
@@ -83,7 +84,7 @@ export default function Navbar() {
               <div className={`text-3xl transition-colors duration-300 ${isScrolled ? 'text-[var(--color-gold)]' : 'text-[var(--color-saffron)]'}`}>
                 ॐ
               </div>
-              <span className="text-xl md:text-2xl font-serif font-bold tracking-wider mt-1 text-center leading-none uppercase">
+              <span className="text-xl md:text-2xl font-serif font-bold  mt-1 text-center leading-none uppercase">
                 {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}
               </span>
             </Link>
@@ -95,7 +96,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className={`text-sm tracking-wide uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
+                className={`text-sm uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
                   pathname === link.href ? "text-[var(--color-saffron)]" : ""
                 }`}
               >
@@ -154,7 +155,7 @@ export default function Navbar() {
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className={`text-base font-medium uppercase tracking-wider py-2 ${
+              className={`text-base font-medium uppercase py-2 ${
                 pathname === link.href ? "text-[var(--color-saffron)]" : "text-gray-800"
               }`}
             >

@@ -20,7 +20,7 @@ export default function AboutPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-60"></div>
         </div>
         <div className="relative z-10 text-center px-4">
-          <span className="text-white/80 tracking-[0.2em] text-sm font-bold uppercase mb-4 block">{t("Our Heritage", "ನಮ್ಮ ಪರಂಪರೆ", "हमारी विरासत")}</span>
+          <span className="text-white/80 text-sm font-bold uppercase mb-4 block">{t("Our Heritage", "ನಮ್ಮ ಪರಂಪರೆ", "हमारी विरासत")}</span>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white mb-6 drop-shadow-md">{t("About the Temple", "ದೇವಸ್ಥಾನದ ಬಗ್ಗೆ", "मंदिर के बारे में")}</h1>
         </div>
       </section>

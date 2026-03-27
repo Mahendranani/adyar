@@ -11,19 +11,19 @@ export default function AboutSection({ id = "about" }) {
           <div>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6 text-center md:text-left">{t("About the Temple", "ದೇವಸ್ಥಾನದ ಬಗ್ಗೆ", "मंदिर के बारे में")}</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              {t("Adyar Sri Veeranjaneya Swamy Temple is a well-established religious institution committed to preserving spiritual values, cultural practices, and community engagement.",
-                 "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನವು ಆಧ್ಯಾತ್ಮಿಕ ಮೌಲ್ಯಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಆಚರಣೆಗಳು ಮತ್ತು ಸಮುದಾಯದ ಸಹಭಾಗಿತ್ವವನ್ನು ಉಳಿಸಲು ಬದ್ಧವಾಗಿರುವ ಒಂದು ಸುಸ್ಥಾಪಿತ ಧಾರ್ಮಿಕ ಸಂಸ್ಥೆಯಾಗಿದೆ.",
-                 "अड्यार श्री वीरान्जनेय स्वामी मंदिर आध्यात्मिक मूल्यों, सांस्कृतिक प्रथाओं और सामुदायिक जुड़ाव को संरक्षित करने के लिए प्रतिबद्ध एक अच्छी तरह से स्थापित धार्मिक संस्था है।")}
+              {t("Welcome to the Adyar Sri Veeranjaneya Swamy Temple, a sacred spiritual center located in Adyar, Mangalore. Dedicated to Lord Hanuman, this temple is known for its vibrant traditions, deep-rooted cultural values, and strong community participation. Devotees visit this temple seeking blessings, strength, and spiritual peace.",
+                 "ಆದ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನಕ್ಕೆ ಸ್ವಾಗತ. ಮಂಗಳೂರು ನಗರದ ಆದ್ಯಾರ್ ಪ್ರದೇಶದಲ್ಲಿ ಇರುವ ಈ ಪವಿತ್ರ ದೇವಾಲಯವು ಆಧ್ಯಾತ್ಮಿಕ ಕೇಂದ್ರವಾಗಿದೆ. ಈ ದೇವಸ್ಥಾನವು ಭಗವಾನ್ ಹನುಮಂತನಿಗೆ ಸಮರ್ಪಿತವಾಗಿದ್ದು, ತನ್ನ ಚೈತನ್ಯಮಯ ಪರಂಪರೆಗಳು, ಆಳವಾದ ಸಾಂಸ್ಕೃತಿಕ ಮೌಲ್ಯಗಳು ಮತ್ತು ಬಲವಾದ ಸಮುದಾಯ ಪಾಲ್ಗೊಳ್ಳುವಿಕೆಯಿಂದ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. ಭಕ್ತರು ಆಶೀರ್ವಾದ, ಶಕ್ತಿ ಮತ್ತು ಆತ್ಮಶಾಂತಿಗಾಗಿ ಈ ದೇವಸ್ಥಾನಕ್ಕೆ ಭೇಟಿ ನೀಡುತ್ತಾರೆ.",
+                 "आद्यर श्री वीरंजनेय स्वामी मंदिर में आपका स्वागत है, जो मंगलुरु के आद्यर क्षेत्र में स्थित एक पवित्र आध्यात्मिक केंद्र है। यह मंदिर भगवान हनुमान को समर्पित है और अपनी जीवंत परंपराओं, गहरी सांस्कृतिक मूल्यों और मजबूत सामुदायिक भागीदारी के लिए प्रसिद्ध है। भक्त यहां आशीर्वाद, शक्ति और आध्यात्मिक शांति प्राप्त करने के लिए आते हैं।")}
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              {t("Situated in the serene surroundings of Adyar, near Mangaluru, the temple stands as a beacon of hope and devotion, drawing thousands of devotees who seek the blessings of the Lord.",
-                 "ಮಂಗಳೂರು ಸಮೀಪದ ಅಡ್ಯಾರ್‌ನ ಪ್ರಶಾಂತ ಪರಿಸರದಲ್ಲಿರುವ ಈ ದೇವಸ್ಥಾನವು ಭರವಸೆ ಮತ್ತು ಭಕ್ತಿಯ ಸಂಕೇತವಾಗಿದೆ, ಭಗವಂತನ ಆಶೀರ್ವಾದವನ್ನು ಪಡೆಯಲು ಸಾವಿರಾರು ಭಕ್ತರನ್ನು ಸೆಳೆಯುತ್ತದೆ.",
-                 "मंगलौर के पास अड्यार की शांत वादियों में स्थित यह मंदिर आशा और भक्ति की किरण के रूप में खड़ा है, जो हजारों भक्तों को आकर्षित करता है जो भगवान का आशीर्वाद चाहते हैं।")}
+              {t("Sri Veeranjaneya Swamy, an incarnation of Lord Hanuman, symbolizes devotion, strength, courage, and loyalty. Worshipping Lord Hanuman is believed to remove obstacles and grant mental and spiritual strength.",
+                 "ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ, ಭಗವಾನ್ ಹನುಮಂತನ ಅವತಾರ, ಭಕ್ತಿ, ಶಕ್ತಿ, ಧೈರ್ಯ ಮತ್ತು ನಿಷ್ಠೆಯ ಸಂಕೇತವಾಗಿದೆ. ಭಗವಾನ್ ಹನುಮಂತನನ್ನು ಪೂಜಿಸುವುದರಿಂದ ಅಡೆತಡೆಗಳು ನಿವಾರಣೆಯಾಗುತ್ತವೆ ಮತ್ತು ಮಾನಸಿಕ ಹಾಗೂ ಆಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿ ಲಭಿಸುತ್ತದೆ ಎಂದು ನಂಬಲಾಗಿದೆ.",
+                 "श्री वीरंजनेय स्वामी, भगवान हनुमान का एक अवतार, भक्ति, शक्ति, साहस और निष्ठा का प्रतीक हैं। भगवान हनुमान की पूजा करने से बाधाएं दूर होती हैं और मानसिक व आध्यात्मिक शक्ति मिलती है।")}
             </p>
           </div>
-          <div className="relative h-[400px] rounded-lg overflow-hidden shadow-2xl">
+          <div className="relative w-[400px] h-[400px] rounded-lg overflow-hidden shadow-2xl">
             <Image
-              src="/images/2.jpeg"
+              src="/images/6.jpeg"
               alt="Temple Devotion"
               fill
               className="object-cover"

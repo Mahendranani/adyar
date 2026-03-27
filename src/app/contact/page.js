@@ -51,7 +51,7 @@ export default function ContactPage() {
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Address", "ವಿಳಾಸ", "पता")}</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase text-sm">{t("Address", "ವಿಳಾಸ", "पता")}</h3>
                   <p className="text-white leading-relaxed">
                     {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ", "अड्यार श्री वीरान्जनेय स्वामी मंदिर")}<br/>
                     {t("Adyar, Mangaluru,", "ಅಡ್ಯಾರ್, ಮಂಗಳೂರು,", "अड्यार, मंगलुरु,")}<br/>
@@ -64,7 +64,7 @@ export default function ContactPage() {
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Temple Timings", "ದೇವಸ್ಥಾನದ ಸಮಯ", "मंदिर का समय")}</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase text-sm">{t("Temple Timings", "ದೇವಸ್ಥಾನದ ಸಮಯ", "मंदिर का समय")}</h3>
                   <p className="text-white leading-relaxed">
                     {t("Morning: 6:00 AM – 12:00 PM", "ಬೆಳಿಗ್ಗೆ: 6:00 – 12:00", "सुबह: 6:00 - 12:00")}<br/>
                     {t("Evening: 5:00 PM – 8:30 PM", "ಸಂಜೆ: 5:00 – 8:30", "शाम: 5:00 - 8:30")}
@@ -76,7 +76,7 @@ export default function ContactPage() {
               <div className="flex items-start space-x-4">
                 <div className="text-2xl text-[var(--color-saffron)] mt-1"></div>
                 <div>
-                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase tracking-wider text-sm">{t("Contact Details", "ಸಂಪರ್ಕ ವಿವರಗಳು", "संपर्क विवरण")}</h3>
+                  <h3 className="font-bold text-[var(--color-text-dark)] mb-1 uppercase text-sm">{t("Contact Details", "ಸಂಪರ್ಕ ವಿವರಗಳು", "संपर्क विवरण")}</h3>
                   <p className="text-white leading-relaxed">
                     {t("Phone:", "ದೂರವಾಣಿ:", "फ़ोन:")} +91 XXXXX XXXXX<br/>
                     {t("Email:", "ಇಮೇಲ್:")} info@veeranjaneyatemple.org

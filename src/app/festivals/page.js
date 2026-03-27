@@ -63,7 +63,7 @@ export default function FestivalsPage() {
 
           <div className="w-3/5 p-6 md:p-16 flex flex-col justify-center bg-white relative">
             <div className="absolute top-0 right-0 p-8 text-8xl opacity-5 text-[var(--color-saffron)]"></div>
-            <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4">Our Tradition</span>
+            <span className="text-[var(--color-saffron)] font-bold  uppercase text-sm mb-4">Our Tradition</span>
             <h2 className="text-xl md:text-3xl font-serif font-bold text-[var(--color-text-dark)] mb-3 md:mb-6">The Horakanike Tradition</h2>
             <p className="text-gray-700 text-sm md:text-lg leading-relaxed">
               The Horakanike tradition represents collective devotion where devotees offer items to support temple celebrations. This beautiful practice highlights the core values of unity and selfless service, ensuring that our festivals remain a community-driven celebration.

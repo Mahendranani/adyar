@@ -37,7 +37,7 @@ export default function OrganizationSection() {
     <section className="py-15 bg-white px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">{t("Leadership", "ನೇತೃತ್ವ", "नेतृत्व")}</span>
+          <span className="text-[var(--color-saffron)] font-bold uppercase text-sm mb-4 block">{t("Leadership", "ನೇತೃತ್ವ", "नेतृत्व")}</span>
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">{t("Our Organization", "ನಮ್ಮ ಸಂಸ್ಥೆ", "हमारा संगठन")}</h2>
           <div className="w-24 h-1 bg-[var(--color-gold)] mx-auto"></div>
         </div>
@@ -58,7 +58,7 @@ export default function OrganizationSection() {
               </div>
               <div className="text-center">
                 <h3 className="text-xl font-serif font-bold text-[var(--color-text-dark)] mb-1">{member.name}</h3>
-                <p className="text-[var(--color-saffron)] font-medium text-sm uppercase tracking-wider">{member.designation}</p>
+                <p className="text-[var(--color-saffron)] font-medium text-sm uppercase">{member.designation}</p>
               </div>
             </div>
           ))}
