@@ -11,25 +11,81 @@ export default function Navbar() {
   const pathname = usePathname();
 
   useEffect(() => {
+    if (isMobileMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+  }, [isMobileMenuOpen]);
+
+  useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      document.body.style.overflow = "auto"; // Clean up
+    };
   }, []);
+
+  // Categorized Navigation Data for Mobile
+  const menuSections = [
+    {
+      id: "main",
+      links: [
+        { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
+        { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
+        { name: t("Discover Adyar", "ಅಡ್ಯಾರ್ ಅನ್ವೇಷಿಸಿ", "अड्यार की खोज"), href: "/discover" },
+        { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
+        { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
+      ]
+    },
+    // {
+    //   id: "nearby",
+    //   title: t("Nearby Locations", "ಹತ್ತಿರದ ಸ್ಥಳಗಳು", "आस-पास के स्थान"),
+    //   links: [
+    //     { name: t("Mahalingeshwara Temple", "ಮಹಾಲಿಂಗೇಶ್ವರ ದೇವಾಲಯ", "महालिंगेश्वर मंदिर"), href: "/discover#mahalingeshwara" },
+    //     { name: t("Saripalla View Point", "ಸರಿಪಳ್ಳ ವ್ಯೂ ಪಾಯಿಂಟ್", "सरिपल्ला व्यू पॉइंट"), href: "/discover#saripalla" },
+    //     { name: t("Adyar Falls", "ಅಡ್ಯಾರ್ ಜಲಪಾತ", "अड्यार फॉल्स"), href: "/discover#waterfalls" },
+    //     { name: t("Netravati Bridge", "ನೇತ್ರಾವತಿ ಸೇತುವೆ", "नेत्रवती पुल"), href: "/discover#bridge" },
+    //   ]
+    // },
+    // {
+    //   id: "services",
+    //   links: [
+    //     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
+    //     { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
+    //   ]
+    // },
+    {
+      id: "gallery",
+      title: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"),
+      links: [
+        { name: t("Photos", "ಫೋಟೋಗಳು", "फोटो"), href: "/gallery#photos" },
+        { name: t("Videos", "ವಿಡಿಯೋಗಳು", "वीडियो"), href: "/gallery#videos" },
+      ]
+    },
+    {
+      id: "info",
+      links: [
+        { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
+        { name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact" },
+      ]
+    }
+  ];
 
   const leftLinks = [
     { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
     { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
     { name: t("Discover", "ಶೋಧಿಸಿ", "खोजें"), href: "/discover" },
     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
-    { name: t("Festivals", "ಹಬ್ಬಗಳು", "त्यौहार"), href: "/#festivals" },
   ];
 
   const rightLinks = [
-    { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
+    {name: t("Festivals", "ಹಬ್ಬಗಳು", "त्योहार"), href: "/festivals"},
     { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
-    { name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact" },
+    { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
     { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
   ];
 
@@ -143,25 +199,77 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu Overlay */}
+      {/* Mobile Menu Overlay - Professional Redesign */}
       <div 
-        className={`md:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md shadow-xl transition-all duration-300 overflow-hidden ${
-          isMobileMenuOpen ? "max-h-96 border-t border-gray-100" : "max-h-0"
+        className={`fixed inset-0 bg-white z-[100] transition-all duration-500 transform h-[100dvh] ${
+          isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
-        <div className="flex flex-col px-4 py-8 space-y-4 text-center">
-          {allLinks.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              onClick={() => setIsMobileMenuOpen(false)}
-              className={`text-base font-medium uppercase py-2 ${
-                pathname === link.href ? "text-[var(--color-saffron)]" : "text-gray-800"
-              }`}
-            >
-              {link.name}
+        <div className="h-full flex flex-col relative overflow-hidden">
+          {/* Mobile Header */}
+          <div className="flex justify-between items-center px-6 py-6 border-b border-gray-100 bg-white sticky top-0 z-10">
+            <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-2">
+              <span className="text-2xl text-[var(--color-saffron)] font-medium">ॐ</span>
+              <span className="text-xl font-serif font-medium text-[var(--color-saffron)] uppercase">
+                {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}
+              </span>
             </Link>
-          ))}
+            <button 
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="p-2 text-gray-800 hover:text-[var(--color-saffron)] transition-colors"
+              aria-label="Close Menu"
+            >
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
+          {/* Mobile Navigation Content */}
+          <div className="flex-1 overflow-y-auto px-8 py-6 space-y-10 pb-10">
+            {menuSections.map((section) => (
+              <div key={section.id} className="space-y-3 text-[18px]">
+                {section.title && (
+                  <h3 className="text-[10px] font-medium text-gray-600 uppercase">
+                    {section.title}
+                  </h3>
+                )}
+                <div className={`${section.title ? "border-l-2 border-gray-100 pl-6 space-y-4" : "space-y-6"}`}>
+                  {section.links.map((link) => (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className={`block text-md font-medium uppercase hover:text-[var(--color-saffron)] transition-colors ${
+                        pathname === link.href ? "text-[var(--color-saffron)]" : "text-gray-900"
+                      }`}
+                    >
+                      {link.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+
+            {/* Mobile Language Switcher Bottom */}
+            <div className="pt-8 border-t border-gray-100">
+              <div className="flex bg-gray-50 rounded-xl p-1.5 border border-gray-100 w-fit">
+                {['en', 'kn', 'hi'].map((lang) => (
+                  <button
+                    key={lang}
+                    onClick={() => toggleLanguage(lang)}
+                    className={`px-5 py-2.5 rounded-lg text-xs font-black transition-all duration-300 ${
+                      language === lang
+                        ? "bg-[var(--color-saffron)] text-white shadow-lg scale-105"
+                        : "text-gray-400 hover:text-gray-600"
+                    }`}
+                  >
+                    {lang.toUpperCase()}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </nav>
