@@ -29,10 +29,12 @@ export default function Footer() {
             <h3 className="text-lg font-serif font-semibold text-[var(--color-saffron)] uppercase">{t("Quick Links", "ತ್ವರಿತ ಕೊಂಡಿಗಳು", "त्वरित लिंक")}</h3>
             <div className="grid grid-cols-2 gap-2 text-sm">
               <Link href="/history" className="hover:text-[var(--color-saffron)] transition-colors">{t("History", "ಇತಿಹಾಸ", "इतिहास")}</Link>
+              <Link href="/discover" className="hover:text-[var(--color-saffron)] transition-colors">{t("Discover", "ತಿಳಿದುಕೊಳ್ಳಿ", "जानें")}</Link>
               <Link href="/poojas" className="hover:text-[var(--color-saffron)] transition-colors">{t("Poojas & Sevas", "ಪೂಜೆಗಳು ಮತ್ತು ಸೇವೆಗಳು", "पूजा और सेवा")}</Link>
-              <Link href="/#festivals" className="hover:text-[var(--color-saffron)] transition-colors">{t("Festivals", "ಹಬ್ಬಗಳು", "त्यौहार")}</Link>
+              <Link href="/Events" className="hover:text-[var(--color-saffron)] transition-colors">{t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम")}</Link>
               <Link href="/gallery" className="hover:text-[var(--color-saffron)] transition-colors">{t("Gallery", "ಗ್ಯಾಲರಿ", "गैलरी")}</Link>
               <Link href="/donation" className="hover:text-[var(--color-saffron)] transition-colors">{t("Donation", "ದೇಣಿಗೆ", "दान")}</Link>
+              <Link href="/how-to-reach" className="hover:text-[var(--color-saffron)] transition-colors">{t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुंचें")}</Link>
               <Link href="/contact" className="hover:text-[var(--color-saffron)] transition-colors">{t("Contact", "ಸಂಪರ್ಕ", "संपर्क")}</Link>
             </div>
           </div>

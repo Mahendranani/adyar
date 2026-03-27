@@ -14,7 +14,7 @@ export default function AboutPage() {
             src="/images/4.jpeg"
             alt="Temple Architecture"
             fill
-            className="object-cover opacity-20 mix-blend-overlay"
+            className="object-cover opacity-40 mix-blend-overlay"
             unoptimized
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-60"></div>

@@ -1,10 +1,12 @@
 "use client";
+import { useState } from "react";
 import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import Button from "@/components/ui/Button";
 
 export default function DiscoverPage() {
   const { t } = useLanguage();
+  const [selectedImage, setSelectedImage] = useState(null);
 
   const locations = [
     {
@@ -77,10 +79,15 @@ export default function DiscoverPage() {
     <div className="flex flex-col min-h-screen pt-20 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
       <section className="relative py-24 bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0 text-center opacity-10 flex items-center justify-center whitespace-nowrap overflow-hidden select-none pointer-events-none">
-          <span className="text-[200px] font-black font-serif italic uppercase text-white leading-none block transform -rotate-12">
-            DISCOVER ADYAR
-          </span>
+        <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
+          <Image 
+            src="/images/saripalla/view2.webp" 
+            alt="Discover" 
+            fill 
+            className="object-cover"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-transparent"></div>
         </div>
         <div className="relative z-10 text-center px-4">
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">
@@ -100,15 +107,22 @@ export default function DiscoverPage() {
           <section key={loc.id} className={`py-16 md:py-24 flex flex-col md:flex-row gap-12 items-center ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
             {/* Image Area */}
             <div className="w-full md:w-1/2 group">
-              <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform transition-all duration-500 group-hover:scale-105 group-hover:-rotate-1">
+              <div 
+                className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform transition-all duration-500 group-hover:scale-105 group-hover:-rotate-1 cursor-pointer"
+                onClick={() => setSelectedImage(loc.image)}
+              >
                 <Image
                   src={loc.image}
                   alt={t(loc.title.en, loc.title.kn, loc.title.hi)}
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                   unoptimized
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span className="bg-white/20 backdrop-blur-md px-6 py-2 rounded-full text-white font-medium uppercase text-xs border border-white/30 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                    {t("View Full", "ಪೂರ್ತಿ ನೋಡಿ", "पूरा देखें")}
+                  </span>
+                </div>
                 {/* Distance Badge */}
                 <div className="absolute top-6 right-6 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full text-xs font-bold text-[var(--color-saffron)] shadow-lg uppercase ">
                   {t(`${loc.distance} from Temple`, `ದೇವಸ್ಥಾನದಿಂದ ${loc.distance}`, `मंदिर से ${loc.distance}`)}
@@ -151,6 +165,39 @@ export default function DiscoverPage() {
           </p>
         </div>
       </section>
+      {/* Image Modal */}
+      {selectedImage && (
+        <div 
+          className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 md:p-8 transition-all duration-300 animate-fade-in"
+          onClick={() => setSelectedImage(null)}
+        >
+          <div 
+            className="relative max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl transition-all duration-500 transform animate-zoom-in"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close Button */}
+            <button 
+              className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/20 hover:bg-white/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95 group"
+              onClick={() => setSelectedImage(null)}
+            >
+              <svg className="w-6 h-6 group-hover:rotate-90 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+
+            {/* Image Container */}
+            <div className="relative aspect-[4/3] w-full max-h-[85vh]">
+              <Image
+                src={selectedImage}
+                alt="Full Preview"
+                fill
+                className="object-contain"
+                unoptimized
+              />
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

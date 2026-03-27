@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import Button from "@/components/ui/Button";
 
@@ -47,7 +48,17 @@ export default function HowToReachPage() {
 
       <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
-        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
+        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90">
+          <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
+            <Image 
+              src="/images/saripalla/view5.webp" 
+              alt="Discover" 
+              fill 
+              className="object-cover"
+              unoptimized
+            />
+          </div>
+        </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">
