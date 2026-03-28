@@ -2,6 +2,7 @@ import "./globals.css";
 import { Poppins, Cute_Font } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FlashPage from "@/components/FlashPage";
 import { LanguageProvider } from "@/context/LanguageContext";
 
 const poppins = Poppins({
@@ -31,6 +32,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`scroll-smooth ${poppins.variable} ${cuteFont.variable}`}>
       <body className={`${poppins.className} antialiased min-h-screen flex flex-col`}>
         <LanguageProvider>
+          <FlashPage />
           <Navbar />
           <main className="flex-grow">
             {children}
