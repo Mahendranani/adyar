@@ -170,33 +170,25 @@ export default function PoojasPage() {
   return (
     <div className="flex flex-col min-h-screen pt-0">
       {/* Page Header */}
-      <section className="py-20 h-100 w-full bg-[var(--color-saffron)] text-center text-white relative overflow-hidden">
+
+<section className="relative h-120 w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)]/40 to-[var(--color-deep-red)]/20 mix-blend-overlay">
-          <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
-          <Image 
-            src="/images/2.jpeg" 
-            alt="Discover" 
-            fill 
+          <Image
+            src="/images/lord-hanuman2.jpg"
+            alt="Temple Architecture"
+            fill
             className="object-cover"
             unoptimized
           />
         </div>
-          </div>
-        </div>
-        <div className="relative z-10">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4 drop-shadow-md">{t("Poojas & Sevas", "ಪೂಜೆಗಳು ಮತ್ತು ಸೇವೆಗಳು", "पूजा और सेवा")}</h1>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">
-            {t("Participate in the divine rituals and seek the blessings of Lord Veeranjaneya.",
-              "ಭಗವಂತನ ದೈವೀ ಆಚರಣೆಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳಿ ಮತ್ತು ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿಯ ಕೃಪೆಗೆ ಪಾತ್ರರಾಗಿ.",
-              "दिव्य अनुष्ठानों में भाग लें और भगवान वीरान्जनेय का आशीर्वाद प्राप्त करें।")}
-          </p>
+        <div className="relative z-10 text-center px-4 my-5">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-cute-latin font-bold text-white mb-6 drop-shadow-md">{t("Poojas & Sevas", "ಪೂಜೆಗಳು ಮತ್ತು ಸೇವೆಗಳು", "पूजा और सेवा")}</h1>
+          <p className="text-white/80 text-sm font-md mb-4 block">{t("Participate in the divine rituals and seek the blessings of Lord Veeranjaneya.", "ಭಗವಂತನ ದೈವೀ ಆಚರಣೆಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳಿ ಮತ್ತು ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿಯ ಕೃಪೆಗೆ ಪಾತ್ರರಾಗಿ.", "दिव्य अनुष्ठानों में भाग लें और भगवान वीरान्जनेय का आशीर्वाद प्राप्त करें।")}</p>
         </div>
       </section>
-
       {/* Sevas Grid */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-full mx-auto w-full">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-12">
           {allSevas.map((seva, idx) => (
             <div key={idx} className="bg-white rounded-2xl p-6 shadow-md border border-[var(--color-saffron)]/10 hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
               {/* Om Watermark */}

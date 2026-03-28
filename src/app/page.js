@@ -29,8 +29,8 @@ export default function Home() {
             {/* <video autoPlay loop muted className="absolute inset-0 w-full h-full object-cover object-center z-10">
               <source src="/videos/hero videos/logo.mp4" type="video/mp4" />
             </video> */}
-            <video autoPlay loop className="absolute inset-0 w-full h-full object-cover object-center top-0 bottom-30 z-0">
-              <source src="/videos/hero videos/heropage.mp4" type="video/mp4" />
+            <video autoPlay loop muted className="absolute inset-0 w-full h-full object-cover object-center top-0 bottom-30 z-0">
+              <source src="/videos/hero-videos/heropage.mp4" type="video/mp4" />
             </video>
           </div>
           {/* Layered Overlays for Text Contrast and Vibrancy */}

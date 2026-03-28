@@ -46,30 +46,21 @@ export default function HowToReachPage() {
     <div className="flex flex-col min-h-screen pt-0 bg-[var(--color-light-cream)]">
       {/* Header */}
 
-      <section className="h-100 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
-        {/* Simulating a map visual or hero image depending on available setup */}
-        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90">
-          <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
-            <Image 
-              src="/images/saripalla/view5.webp" 
-              alt="Discover" 
-              fill 
-              className="object-cover"
-              unoptimized
-            />
-          </div>
+<section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/images/saripalla/view5.webp"
+            alt="Discover"
+            fill
+            className="object-cover "
+            unoptimized
+          />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
-        <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">
-            {t("How to Reach the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ತಲುಪುವುದು ಹೇಗೆ", "मंदिर तक कैसे पहुँचें")}
-          </h1>
-          <p className="text-lg text-white italic max-w-2xl mx-auto">
-          {t("Find directions from major landmarks in Mangalore to the temple", "ಮಂಗಳೂರಿನ ಪ್ರಮುಖ ಸ್ಥಳಗಳಿಂದ ದೇವಸ್ಥಾನಕ್ಕೆ ತಲುಪುವ ದಾರಿಗಳನ್ನು ತಿಳಿಯಿರಿ", "मंगलौर के प्रमुख स्थलों से मंदिर तक के मार्ग खोजें।")}
-        </p>
+        <div className="relative z-10 text-center px-4 my-5">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-cute-latin font-bold text-white mb-6 drop-shadow-md">{t("How to Reach the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ತಲುಪುವುದು ಹೇಗೆ", "मंदिर तक कैसे पहुँचें")}</h1>
+          <p className="text-white/80 text-sm font-md mb-4 block">{t("Find directions from major landmarks in Mangalore to the temple", "ಮಂಗಳೂರಿನ ಪ್ರಮುಖ ಸ್ಥಳಗಳಿಂದ ದೇವಸ್ಥಾನಕ್ಕೆ ತಲುಪುವ ದಾರಿಗಳನ್ನು ತಿಳಿಯಿರಿ", "मंगलौर के प्रमुख स्थलों से मंदिर तक के मार्ग खोजें।")}</p>
         </div>
       </section>
-
       <div className="max-w-5xl mx-auto py-10 px-4 sm:px-6 lg:px-8 w-full space-y-16 pb-24">
         {/* Main Temple Location */}
         <div className="bg-white rounded-2xl shadow-xl overflow-hidden border border-[var(--color-gold)]/20">

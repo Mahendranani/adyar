@@ -46,11 +46,11 @@ export default function DonationPage() {
   ];
 
   return (
-    <div className="flex flex-col py-24 pt-0 bg-gray-50">
-        <section className="h-100 py-24 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
+    <div className="flex flex-col pt-0 bg-gray-50">
+        <section className="h-120 py-24 sm:h-120 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
-        <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90">
-          <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
+        <div className="absolute inset-0">
+          <div className="absolute inset-0 z-0 select-none pointer-events-none">
           <Image 
             src="/images/3.jpeg" 
             alt="Discover" 
@@ -60,7 +60,6 @@ export default function DonationPage() {
           />
         </div>
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
           <h1 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Support the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ", "मंदिर का समर्थन करें")}</h1>
           <p className="text-lg text-white/90 max-w-3xl mx-auto">
@@ -71,15 +70,15 @@ export default function DonationPage() {
         </div>
         </section>
 
-      <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full mb-20">
+      <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full mb-10">
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
           
           {/* Left Side: Information */}
           <div className="lg:w-2/5 bg-[var(--color-saffron)] p-10 text-white relative flex flex-col overflow-hidden">
-            <div className="absolute top-0 right-0 opacity-40 -mr-16 -mt-16">
-              <Image src="/images/3.jpeg" alt="Temple Decor" width={400} height={400} className="object-cover rounded-full" />
+            <div className="absolute top-0 right-0 opacity-90 -mr-16 -mt-16">
+              <Image src="/images/hanuman.jpg" alt="Temple Decor" width={400} height={400} className="object-cover rounded-full" />
             </div>
-            <div className="relative z-10 flex-grow pt-80">
+            <div className="relative z-10 flex-grow pt-100">
               <h3 className="text-2xl font-serif font-bold mb-8 text-white drop-shadow-sm">{t("Why Donate?", "ಯಾಕೆ ದೇಣಿಗೆ ನೀಡಬೇಕು?", "दान क्यों करें?")}</h3>
               <ul className="space-y-6">
                 <li className="flex items-start">
@@ -102,14 +101,7 @@ export default function DonationPage() {
                 </li>
               </ul>
             </div>
-            
-            <div className="relative z-10 mt-12 pt-8 border-t border-white/10 flex items-center gap-4">
-              <span className="text-2xl"></span>
-              <div>
-                <p className="font-semibold text-[var(--color-gold)]">{t("100% Secure Transaction", "100% ಸುರಕ್ಷಿತ ವ್ಯವಹಾರ", "100% सुरक्षित लेनदेन")}</p>
-                <p className="text-xs text-white/60">{t("Your payment information is encrypted and safe.", "ನಿಮ್ಮ ಪಾವತಿ ಮಾಹಿತಿಯು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿದ್ದು ಸುರಕ್ಷಿತವಾಗಿದೆ.", "आपकी भुगतान जानकारी एन्क्रिप्टेड और सुरक्षित है।")}</p>
-              </div>
-            </div>
+          
           </div>
 
           {/* Right Side: Form */}

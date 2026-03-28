@@ -33,27 +33,23 @@ export default function GalleryPage() {
   return (
     <div className="flex flex-col min-h-screen pt-0 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
-      <section className="relative py-24 h-100 w-full bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
-                  <div className="absolute inset-0 z-0 opacity-30 select-none pointer-events-none">
-                    <Image 
-                      src="/images/8.jpeg" 
-                      alt="Discover" 
-                      fill 
-                      className="object-cover"
-                      priority
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-transparent"></div>
-                  </div>
-        <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ", "मंदिर गैलरी")}</h1>
-          <p className="text-lg text-white/90 max-w-2xl mx-auto">
-            {t("A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.",
-              "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.",
-              "हमारे आध्यात्मिक घर के पवित्र क्षणों, भव्य उत्सवों और सुंदर वास्तुकला की एक दृश्य यात्रा।")}
-          </p>  
-        </div>
-      </section>
 
+      <section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image 
+            src="/images/8.jpeg" 
+            alt="Discover" 
+            fill 
+            className="object-cover"
+            priority
+          />
+        </div>
+        <div className="relative z-10 text-center px-4 my-5">
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ", "मंदिर गैलरी")}</h1>
+          <p className="text-white/80 text-sm font-md mb-4 block">{t("A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.",
+              "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.",
+              "हमारे आध्यात्मिक घर के पवित्र क्षणों, भव्य उत्सवों और सुंदर वास्तुकला की एक दृश्य यात्रा।")}</p>          </div>
+      </section>
       {/* Tab Switcher */}
       <section className="py-12 border-b border-gray-200 bg-white shadow-sm sticky top-20 z-30">
         <div className="max-w-7xl mx-auto px-4 flex justify-center gap-8">

@@ -37,6 +37,21 @@ export default function ContactPage() {
           <p className="text-lg text-white/90">{t("We welcome your queries and suggestions.", "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸಲಹೆಗಳನ್ನು ನಾವು ಸ್ವಾಗತಿಸುತ್ತೇವೆ.", "हम आपके प्रश्नों और सुझावों का स्वागत करते हैं।")}</p>
         </div>
       </section>
+      <section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
+              <div className="absolute inset-0 z-0">
+                <Image
+                  src="/images/temple-hall.jpeg"
+                  alt="Temple Architecture"
+                  fill
+                  className="object-cover "
+                  unoptimized
+                />
+              </div>
+              <div className="relative z-10 text-center px-4 my-5">
+                <h1 className="text-3xl md:text-4xl lg:text-5xl font-cute-latin font-bold text-white mb-6 drop-shadow-md">{t("About the Temple", "ದೇವಸ್ಥಾನದ ಬಗ್ಗೆ", "मंदिर के बारे में")}</h1>
+                <p className="text-white/80 text-sm font-md mb-4 block">{t("A sacred place of devotion dedicated to Lord Hanuman", "ಭಗವಂತ ಹನುಮಂತನಿಗೆ ಸಮರ್ಪಿತವಾದ ಭಕ್ತಿಯ ಪವಿತ್ರ ಸ್ಥಳ", "भगवान हनुमान को समर्पित भक्ति का एक पवित्र स्थान")}</p>
+              </div>
+            </section>
 
       {/* Contact Content */}
       <section className="py-20 mt-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full -mt-16">

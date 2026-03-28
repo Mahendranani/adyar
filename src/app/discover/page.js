@@ -78,7 +78,7 @@ export default function DiscoverPage() {
   return (
     <div className="flex flex-col min-h-screen pt-0 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
-      <section className="relative py-15 h-100 w-full bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
+      <section className="relative py-15 h-120 w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
           <Image 
             src="/images/saripalla/view2.webp" 
@@ -87,7 +87,6 @@ export default function DiscoverPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-transparent"></div>
         </div>
         <div className="relative z-10 text-center px-4">
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">
