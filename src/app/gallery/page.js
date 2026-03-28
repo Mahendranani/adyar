@@ -31,9 +31,9 @@ export default function GalleryPage() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen pt-20 pb-20 bg-[var(--color-light-cream)]">
+    <div className="flex flex-col min-h-screen pt-0 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
-      <section className="relative py-24 bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
+      <section className="relative py-24 h-100 w-full bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
                   <div className="absolute inset-0 z-0 opacity-30 select-none pointer-events-none">
                     <Image 
                       src="/images/8.jpeg" 

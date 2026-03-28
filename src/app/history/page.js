@@ -6,22 +6,21 @@ export default function AboutPage() {
   const { t } = useLanguage();
 
   return (
-    <div className="flex flex-col min-h-screen pt-20">
+    <div className="flex flex-col min-h-screen pt-0">
       {/* Page Header */}
-      <section className="relative py-24 bg-[var(--color-saffron)] flex items-center justify-center overflow-hidden">
+      <section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/4.jpeg"
+            src="/images/temple-hall.jpeg"
             alt="Temple Architecture"
             fill
-            className="object-cover opacity-40 mix-blend-overlay"
+            className="object-cover "
             unoptimized
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-60"></div>
         </div>
-        <div className="relative z-10 text-center px-4">
-          <span className="text-white/80 text-sm font-bold uppercase mb-4 block">{t("Our Heritage", "ನಮ್ಮ ಪರಂಪರೆ", "हमारी विरासत")}</span>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white mb-6 drop-shadow-md">{t("About the Temple", "ದೇವಸ್ಥಾನದ ಬಗ್ಗೆ", "मंदिर के बारे में")}</h1>
+        <div className="relative z-10 text-center px-4 my-5">
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-cute-latin font-bold text-white mb-6 drop-shadow-md">{t("About the Temple", "ದೇವಸ್ಥಾನದ ಬಗ್ಗೆ", "मंदिर के बारे में")}</h1>
+          <p className="text-white/80 text-sm font-md mb-4 block">{t("A sacred place of devotion dedicated to Lord Hanuman", "ಭಗವಂತ ಹನುಮಂತನಿಗೆ ಸಮರ್ಪಿತವಾದ ಭಕ್ತಿಯ ಪವಿತ್ರ ಸ್ಥಳ", "भगवान हनुमान को समर्पित भक्ति का एक पवित्र स्थान")}</p>
         </div>
       </section>
 
@@ -41,9 +40,9 @@ export default function AboutPage() {
                  "मंगलुरु के पास अड्यार के शांत वातावरण में स्थित, यह मंदिर आशा और भक्ति के प्रतीक के रूप में खड़ा है, जो भगवान का आशीर्वाद लेने वाले हजारों भक्तों को आकर्षित करता है।")}
             </p>
           </div>
-          <div className="relative h-[400px] rounded-lg overflow-hidden shadow-2xl">
+          <div className="relative h-[500px] w-[500px] rounded-lg overflow-hidden shadow-2xl">
             <Image
-              src="/images/2.jpeg"
+              src="/images/hanuman.jpg"
               alt="Temple Devotion"
               fill
               className="object-cover"

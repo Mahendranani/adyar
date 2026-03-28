@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Poppins } from "next/font/google";
+import { Poppins, Cute_Font } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -10,6 +10,12 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
+const cuteFont = Cute_Font({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-cute-latin",
+});
+
 export const metadata = {
   title: "Adyar Sri Veeranjaneya Swamy Temple",
   description: "A Sacred Center of Devotion, Strength, and Spiritual Harmony",
@@ -17,7 +23,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`scroll-smooth ${poppins.variable}`}>
+    <html lang="en" className={`scroll-smooth ${poppins.variable} ${cuteFont.variable}`}>
       <body className={`${poppins.className} antialiased min-h-screen flex flex-col`}>
         <LanguageProvider>
           <Navbar />

@@ -168,9 +168,9 @@ export default function PoojasPage() {
   const allSevas = [...dailySevas, ...grandSevas];
 
   return (
-    <div className="flex flex-col min-h-screen pt-20">
+    <div className="flex flex-col min-h-screen pt-0">
       {/* Page Header */}
-      <section className="py-20 bg-[var(--color-saffron)] text-center text-white relative overflow-hidden">
+      <section className="py-20 h-100 w-full bg-[var(--color-saffron)] text-center text-white relative overflow-hidden">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)]/40 to-[var(--color-deep-red)]/20 mix-blend-overlay">
           <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">

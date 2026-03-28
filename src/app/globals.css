@@ -5,6 +5,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-poppins), "Poppins", sans-serif;
   --font-serif: var(--font-poppins), "Poppins", serif;
+  --font-cute-latin: var(--font-cute-latin), sans-serif;
   
   --color-saffron: #ea580c; /* Deeper orange/saffron */
   --color-saffron-light: #f97316;

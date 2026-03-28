@@ -43,15 +43,15 @@ export default function TimingsSection({ id = "timings" }) {
             <div 
               key={index} 
               className={`flex flex-col items-center md:items-start text-center md:text-left px-8 md:px-12 ${
-                index !== 0 ? "md:border-l border-gray-100" : ""
+                index !== 0 ? "md:border-l border-orange-200" : ""
               }`}
             >
-              <h3 className="text-4xl lg:text-4xl font-sm text-[var(--color-text-dark)] mb-6 font-sans">
+              <h3 className="text-2xl lg:text-3xl font-bold text-black mb-6 font-sans tracking-tight">
                 {item.time}
               </h3>
               
               <div className="space-y-3">
-                <span className="text-xs uppercase font-medium text-[var(--color-saffron)] block">
+                <span className="text-xs uppercase font-sm text-[var(--color-saffron)] block">
                   {item.label}
                 </span>
                 <p className="text-sm text-gray-500 leading-relaxed max-w-[250px]">

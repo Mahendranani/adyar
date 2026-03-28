@@ -5,6 +5,8 @@ import AboutSection from "@/components/AboutSection";
 import TimingsSection from "@/components/TimingsSection";
 import FestivalsSection from "@/components/FestivalsSection";
 import OrganizationSection from "@/components/OrganizationSection";
+import EventSection from "@/components/EventSection";
+import LocationSection from "@/components/LocationSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Home() {
@@ -24,10 +26,16 @@ export default function Home() {
               className="object-cover object-center"
               priority
             />
+            {/* <video autoPlay loop muted className="absolute inset-0 w-full h-full object-cover object-center z-10">
+              <source src="/videos/hero videos/logo.mp4" type="video/mp4" />
+            </video> */}
+            <video autoPlay loop className="absolute inset-0 w-full h-full object-cover object-center top-0 bottom-30 z-0">
+              <source src="/videos/hero videos/heropage.mp4" type="video/mp4" />
+            </video>
           </div>
           {/* Layered Overlays for Text Contrast and Vibrancy */}
           <div className="absolute inset-0 bg-[var(--color-saffron)]/10 mix-blend-overlay z-10"></div>
-          <div className="absolute inset-0 bg-black/30 z-10"></div>
+          <div className="absolute inset-0 bg-black/20 z-10"></div>
         </div>
 
         {/* Hero Content */}
@@ -38,7 +46,7 @@ export default function Home() {
           <p className="text-xl md:text-xl text-[var(--color-light-cream)] mb-12 font-medium drop-shadow-md max-w-3xl mx-auto">
             {t("A Sacred Center of Devotion, Strength, and Spiritual Harmony", "ಭಕ್ತಿ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಮರಸ್ಯದ ಪವಿತ್ರ ಕೇಂದ್ರ", "भक्ति, शक्ति और आध्यात्मिक सद्भाव का एक पवित्र केंद्र")}
           </p>
-          
+
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <Button href="/poojas" variant="primary">
               {t("Book Seva", "ಸೇವೆ ಬುಕ್ ಮಾಡಿ", "सेवा बुक करें")}
@@ -49,9 +57,12 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <AboutSection />
       <TimingsSection />
-      <OrganizationSection />
+      <EventSection />
       <FestivalsSection />
+      <OrganizationSection />
+      <LocationSection />
     </div>
   );
 }

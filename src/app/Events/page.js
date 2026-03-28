@@ -48,9 +48,9 @@ export default function FestivalsPage() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen pt-20">
+    <div className="flex flex-col min-h-screen pt-0">
       {/* Page Header */}
-      <section className="py-24 bg-[var(--color-saffron)] text-center text-white relative flex flex-col items-center justify-center overflow-hidden">
+      <section className="py-24 h-100 w-full bg-[var(--color-saffron)] text-center text-white relative flex flex-col items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-40">
           <Image
             src="/images/9.jpeg"

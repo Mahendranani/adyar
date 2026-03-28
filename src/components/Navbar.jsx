@@ -92,26 +92,30 @@ export default function Navbar() {
 
   const allLinks = [...leftLinks, ...rightLinks];
 
+  // Routes where the hover color should be black
+  const blackHoverRoutes = ["/history", "/discover", "/donation", "/how-to-reach", "/contact", "/Events"];
+  const hoverColorClass = blackHoverRoutes.includes(pathname) ? "hover:text-black" : "hover:text-[var(--color-saffron)]";
+
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-100 transition-all duration-300 ${
         isScrolled
-          ? "bg-white shadow-lg text-[var(--color-text-dark)]"
-          : " border-b border-[var(--color-saffron)]/10 text-white"
+          ? "bg-white/95 backdrop-blur-md shadow-lg text-[var(--color-text-dark)] py-8"
+          : "text-white py-8"
       }`}
     >
-      <div className="max-w-10xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-10xl mx-auto px-4 sm:px-6 lg:px-8 relative h-full">
         <div className="flex justify-between md:justify-center items-center">
           
   
 
           {/* Desktop Left Links */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden md:flex items-center space-x-8 pr-32">
             {leftLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`text-sm uppercase font-sm hover:text-[var(--color-saffron)] transition-colors ${
+                className={`text-xs uppercase font-bold tracking-widest transition-all duration-300 ${hoverColorClass} ${
                   pathname === link.href ? "text-[var(--color-saffron)]" : ""
                 }`}
               >
@@ -120,10 +124,13 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Center Logo Area */}
-          <div className="flex-1 md:flex-none flex justify-center md:px-12">
+          {/* Center Floating Logo */}
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 z-50">
             <Link href="/" className="flex items-center group">
-              <div className="relative h-48 w-48 md:h-48 md:w-48 transition-transform duration-300 group-hover:scale-110">
+              <div className={`relative transition-all duration-500 transform group-hover:scale-110 ${
+                isScrolled ? "h-30 w-30 -mt-12" : "h-46 w-46 -mt-12"
+              }`}>
+                <div className="absolute inset-0 rounded-full scale-95"></div>
                 <Image
                   src="/images/logo/hanumanlogo.webp"
                   alt="Hanuman Temple Logo"
@@ -136,12 +143,12 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Right Links */}
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden md:flex items-center space-x-8 pl-32">
             {rightLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`text-sm uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
+                className={`text-xs uppercase font-bold tracking-widest transition-all duration-300 ${hoverColorClass} ${
                   pathname === link.href ? "text-[var(--color-saffron)]" : ""
                 }`}
               >

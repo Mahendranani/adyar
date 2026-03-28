@@ -43,10 +43,10 @@ export default function HowToReachPage() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen pt-32 bg-[var(--color-light-cream)]">
+    <div className="flex flex-col min-h-screen pt-0 bg-[var(--color-light-cream)]">
       {/* Header */}
 
-      <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
+      <section className="h-100 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
         <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90">
           <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">

@@ -46,8 +46,8 @@ export default function DonationPage() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen pt-20 bg-gray-50">
-        <section className="h-64 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
+    <div className="flex flex-col py-24 pt-0 bg-gray-50">
+        <section className="h-100 py-24 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
         <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90">
           <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
@@ -62,7 +62,7 @@ export default function DonationPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
         <div className="relative z-10 text-center px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Support the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ", "मंदिर का समर्थन करें")}</h1>
+          <h1 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Support the Temple", "ದೇವಸ್ಥಾನಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ", "मंदिर का समर्थन करें")}</h1>
           <p className="text-lg text-white/90 max-w-3xl mx-auto">
             {t("Donations help sustain temple operations, rituals, festivals, and community services. Your generous contribution ensures the continuation of our sacred traditions.",
                "ದೇಣಿಗೆಗಳು ದೇವಸ್ಥಾನದ ನಿರ್ವಹಣೆ, ಉತ್ಸವಗಳು ಮತ್ತು ಸಮುದಾಯ ಸೇವೆಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ. ನಿಮ್ಮ ಉದಾರ ಕೊಡುಗೆಯು ನಮ್ಮ ಪವಿತ್ರ ಸಂಪ್ರದಾಯಗಳ ಮುಂದುವರಿಕೆಯನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.",

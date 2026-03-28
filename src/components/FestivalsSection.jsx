@@ -4,7 +4,7 @@ import { useLanguage } from "@/context/LanguageContext";
 export default function FestivalsSection({ id = "festivals" }) {
   const { t } = useLanguage();
   return (
-    <section id={id} className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full scroll-mt-20">
+    <section id={id} className="py-15 px-4 sm:px-6 lg:px-8 max-w-10xl  bg-[var(--color-cream)] mx-auto w-full scroll-mt-20">
       <div className="text-center mb-16">
         <div className="relative inline-block mb-4">
           <span className="absolute inset-0 flex items-center justify-center text-6xl opacity-[0.05] pointer-events-none select-none font-serif -z-0">
@@ -20,11 +20,11 @@ export default function FestivalsSection({ id = "festivals" }) {
 
       <div className="bg-white rounded-3xl overflow-hidden shadow-2xl border border-gray-100 flex flex-row mb-24 min-h-[300px]">
         <div className="relative w-2/5 h-auto min-h-[250px]">
-          <Image src="/images/1.jpeg" alt="Horakanike Tradition" fill className="object-cover" />
+          <Image src="/images/6.jpeg" alt="Horakanike Tradition" fill className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-white"></div>
         </div>
         <div className="w-3/5 p-6 md:p-16 flex flex-col justify-center bg-white relative">
-          <h3 className="text-xl md:text-2xl font-bold text-[var(--color-text-dark)] mb-3 md:mb-4">{t("The Horakanike Tradition", "ಹೊರಕಾಣಿಕೆ ಪರಂಪರೆ", "होरकानिके परंपरा")}</h3>
+          <h3 className="text-md md:text-md font-bold text-[var(--color-text-dark)] mb-3 md:mb-4">{t("The Horakanike Tradition", "ಹೊರಕಾಣಿಕೆ ಪರಂಪರೆ", "होरकानिके परंपरा")}</h3>
           <p className="text-gray-700 text-sm md:text-lg leading-relaxed">
             {t("The Horakanike tradition represents collective devotion where devotees offer items to support temple celebrations. This beautiful practice highlights the core values of unity and selfless service.",
                "ಹೊರಕಾಣಿಕೆ ಸಂಪ್ರದಾಯವು ಸಾಮೂಹಿಕ ಭಕ್ತಿಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ, ಅಲ್ಲಿ ಭಕ್ತರು ದೇವಸ್ಥಾನದ ಸಂಭ್ರಮಕ್ಕೆ ವಸ್ತುಗಳನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ. ಈ ಸುಂದರ ಆಚರಣೆಯು ಏಕತೆ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯ ಮೌಲ್ಯವನ್ನು ತೋರಿಸುತ್ತದೆ.",
@@ -68,7 +68,7 @@ export default function FestivalsSection({ id = "festivals" }) {
               />
             </div>
             <div className="p-8 text-center">
-              <h3 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-4">{fest.title}</h3>
+              <h3 className="text-xl font-serif font-bold text-[var(--color-text-dark)] mb-4">{fest.title}</h3>
               <p className="text-gray-600 leading-relaxed">{fest.description}</p>
             </div>
           </div>
