@@ -243,7 +243,7 @@ export default function PoojasPage() {
       </section>
 
       {/* Booking Form Section */}
-      <section id="book-seva" className="py-20 bg-gray-50 border-t border-gray-100 px-4 sm:px-6 lg:px-8">
+      <section id="book-seva" className="py-20 bg-[var(--color-light-cream)] border-t border-gray-100 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
           <div className="grid grid-cols-1 md:grid-cols-5">
 

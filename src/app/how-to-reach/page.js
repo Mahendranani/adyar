@@ -43,7 +43,7 @@ export default function HowToReachPage() {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen pt-0 bg-[var(--color-light-cream)]">
+    <div className="flex flex-col min-h-screen pt-0 bg-white">
       {/* Header */}
 
 <section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">

@@ -78,8 +78,8 @@ export default function DiscoverPage() {
   return (
     <div className="flex flex-col min-h-screen pt-0 pb-20 bg-[var(--color-light-cream)]">
       {/* Page Header */}
-      <section className="relative py-15 h-120 w-full flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-40 select-none pointer-events-none">
+      <section className="relative py-15 h-140 w-full flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0 select-none pointer-events-none">
           <Image 
             src="/images/saripalla/view2.webp" 
             alt="Discover" 
