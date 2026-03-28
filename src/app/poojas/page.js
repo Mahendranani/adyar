@@ -177,7 +177,7 @@ export default function PoojasPage() {
             src="/images/lord-hanuman2.jpg"
             alt="Temple Architecture"
             fill
-            className="object-contain"
+            className="object-cover"
             priority
             unoptimized
           />

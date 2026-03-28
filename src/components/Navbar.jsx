@@ -39,6 +39,7 @@ export default function Navbar() {
         { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
         { name: t("Discover Adyar", "ಅಡ್ಯಾರ್ ಅನ್ವೇಷಿಸಿ", "अड्यार की खोज"), href: "/discover" },
         { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
+        {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
         { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
       ]
     },
@@ -81,13 +82,14 @@ export default function Navbar() {
     { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
     { name: t("Discover", "ಶೋಧಿಸಿ", "खोजें"), href: "/discover" },
     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
+    {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
   ];
 
   const rightLinks = [
     // {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
     { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
     { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
-    // {name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact"},
+    {name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact"},
     // { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
   ];
 
@@ -107,9 +109,6 @@ export default function Navbar() {
     >
       <div className="max-w-10xl mx-auto px-4 sm:px-6 lg:px-8 relative h-full">
         <div className="flex justify-between md:justify-center items-center">
-          
-  
-
           {/* Desktop Left Links */}
           <div className="hidden md:flex items-center space-x-8 pr-32">
             {leftLinks.map((link) => (
@@ -158,7 +157,7 @@ export default function Navbar() {
             ))}
             
             {/* Language Toggle Desktop */}
-            <div className="ml-4 flex bg-white rounded-full p-1 border border-[var(--color-saffron)]/10">
+            <div className="ml-auto flex flex-end bg-white rounded-full p-1 border border-[var(--color-saffron)]/10">
               {['en', 'kn', 'hi'].map((lang) => (
                 <button
                   key={lang}
@@ -177,10 +176,10 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
 
-          <div className="md:hidden flex items-center">
+          <div className="md:hidden flex items-center ml-2">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="focus:outline-none"
+              className="focus:outline-none "
               aria-label="Toggle Menu"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -19,6 +19,9 @@ const cuteFont = Cute_Font({
 export const metadata = {
   title: "Adyar Sri Veeranjaneya Swamy Temple",
   description: "A Sacred Center of Devotion, Strength, and Spiritual Harmony",
+  icons: {
+    icon: '/images/logo/hanuman.jpg',
+  },
 };
 
 export default function RootLayout({ children }) {

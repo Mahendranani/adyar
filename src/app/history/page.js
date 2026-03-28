@@ -40,7 +40,7 @@ export default function AboutPage() {
                 "मंगलुरु के पास अड्यार के शांत वातावरण में स्थित, यह मंदिर आशा और भक्ति के प्रतीक के रूप में खड़ा है, जो भगवान का आशीर्वाद लेने वाले हजारों भक्तों को आकर्षित करता है।")}
             </p>
           </div>
-          <div className="relative h-[500px] w-[500px] rounded-lg overflow-hidden shadow-2xl">
+          <div className="relative h-[550px] w-[450px] rounded-lg overflow-hidden shadow-2xl pl-[20px]">
             <Image
               src="/images/hanuman.jpg"
               alt="Temple Devotion"

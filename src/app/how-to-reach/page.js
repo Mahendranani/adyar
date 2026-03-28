@@ -52,7 +52,7 @@ export default function HowToReachPage() {
             src="/images/saripalla/view5.webp"
             alt="Discover"
             fill
-            className="object-contain "
+            className="object-cover"
             priority
             unoptimized
           />
