@@ -87,6 +87,7 @@ export default function Navbar() {
     // {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
     { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
     { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
+    // {name: t("Contact", "ಸಂಪರ್ಕ", "संपर्क"), href: "/contact"},
     // { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
   ];
 

@@ -14,7 +14,7 @@ export default function AboutPage() {
             src="/images/temple-hall.jpeg"
             alt="Temple Architecture"
             fill
-            className="object-cover "
+            className="object-cover"
             unoptimized
           />
         </div>
@@ -31,13 +31,13 @@ export default function AboutPage() {
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-[var(--color-text-dark)] mb-6">{t("Overview", "ಸ್ಥೂಲ ನೋಟ", "अवलोकन")}</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
               {t("Adyar Sri Veeranjaneya Swamy Temple is a well-established religious institution committed to preserving spiritual values, cultural practices, and community engagement.",
-                 "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನವು ಆಧ್ಯಾತ್ಮಿಕ ಮೌಲ್ಯಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಆಚರಣೆಗಳು ಮತ್ತು ಸಮುದಾಯದ ಸಹಭಾಗಿತ್ವವನ್ನು ಉಳಿಸಲು ಬದ್ಧವಾಗಿರುವ ಒಂದು ಸುಸ್ಥಾಪಿತ ಧಾರ್ಮಿಕ ಸಂಸ್ಥೆಯಾಗಿದೆ.",
-                 "अड्यार श्री वीरान्जनेय स्वामी मंदिर आध्यात्मिक मूल्यों, सांस्कृतिक प्रथाओं और सामुदायिक जुड़ाव को संरक्षित करने के लिए प्रतिबद्ध एक अच्छी तरह से स्थापित धार्मिक संस्था है।")}
+                "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನವು ಆಧ್ಯಾತ್ಮಿಕ ಮೌಲ್ಯಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಆಚರಣೆಗಳು ಮತ್ತು ಸಮುದಾಯದ ಸಹಭಾಗಿತ್ವವನ್ನು ಉಳಿಸಲು ಬದ್ಧವಾಗಿರುವ ಒಂದು ಸುಸ್ಥಾಪಿತ ಧಾರ್ಮಿಕ ಸಂಸ್ಥೆಯಾಗಿದೆ.",
+                "अड्यार श्री वीरान्जनेय स्वामी मंदिर आध्यात्मिक मूल्यों, सांस्कृतिक प्रथाओं और सामुदायिक जुड़ाव को संरक्षित करने के लिए प्रतिबद्ध एक अच्छी तरह से स्थापित धार्मिक संस्था है।")}
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               {t("Situated in the serene surroundings of Adyar, near Mangaluru, the temple stands as a beacon of hope and devotion, drawing thousands of devotees who seek the blessings of the Lord.",
-                 "ಮಂಗಳೂರು ಸಮೀಪದ ಅಡ್ಯಾರ್‌ನ ಪ್ರಶಾಂತ ಪರಿಸರದಲ್ಲಿರುವ ಈ ದೇವಸ್ಥಾನವು ಭರವಸೆ ಮತ್ತು ಭಕ್ತಿಯ ಸಂಕೇತವಾಗಿದೆ, ಭಗವಂತನ ಆಶೀರ್ವಾದವನ್ನು ಪಡೆಯಲು ಸಾವಿರಾರು ಭಕ್ತರನ್ನು ಸೆಳೆಯುತ್ತದೆ.",
-                 "मंगलुरु के पास अड्यार के शांत वातावरण में स्थित, यह मंदिर आशा और भक्ति के प्रतीक के रूप में खड़ा है, जो भगवान का आशीर्वाद लेने वाले हजारों भक्तों को आकर्षित करता है।")}
+                "ಮಂಗಳೂರು ಸಮೀಪದ ಅಡ್ಯಾರ್‌ನ ಪ್ರಶಾಂತ ಪರಿಸರದಲ್ಲಿರುವ ಈ ದೇವಸ್ಥಾನವು ಭರವಸೆ ಮತ್ತು ಭಕ್ತಿಯ ಸಂಕೇತವಾಗಿದೆ, ಭಗವಂತನ ಆಶೀರ್ವಾದವನ್ನು ಪಡೆಯಲು ಸಾವಿರಾರು ಭಕ್ತರನ್ನು ಸೆಳೆಯುತ್ತದೆ.",
+                "मंगलुरु के पास अड्यार के शांत वातावरण में स्थित, यह मंदिर आशा और भक्ति के प्रतीक के रूप में खड़ा है, जो भगवान का आशीर्वाद लेने वाले हजारों भक्तों को आकर्षित करता है।")}
             </p>
           </div>
           <div className="relative h-[500px] w-[500px] rounded-lg overflow-hidden shadow-2xl">
@@ -66,13 +66,13 @@ export default function AboutPage() {
             <h3 className="text-2xl font-serif font-bold text-[var(--color-text-dark)] mb-4 relative z-10">{t("Our Horakanike Tradition", "ನಮ್ಮ ಹೊರಕಾಣಿಕೆ ಪರಂಪರೆ", "हमारी होरकानिके परंपरा")}</h3>
             <p className="text-gray-700 leading-relaxed mb-4 relative z-10">
               {t("The temple is widely recognized for its Horakanike offering tradition, where devotees contribute items for temple festivals. This beautiful practice symbolizes collective devotion and the immense power of community unity.",
-                 "ದೇವಸ್ಥಾನವು ತನ್ನ ಹೊರಕಾಣಿಕೆ ಸಮರ್ಪಣಾ ಪರಂಪರೆಗೆ ವ್ಯಾಪಕವಾಗಿ ಗುರುತಿಸಲ್ಪಟ್ಟಿದೆ, ಇಲ್ಲಿ ಭಕ್ತರು ದೇವಸ್ಥಾನದ ಉತ್ಸವಗಳಿಗಾಗಿ ವಸ್ತುಗಳನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ. ಈ ಸುಂದರ ಆಚರಣೆಯು ಸಾಮೂಹಿಕ ಭಕ್ತಿ ಮತ್ತು ಸಮುದಾಯದ ಏಕತೆಯ ಅಪಾರ ಶಕ್ತಿಯನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ.",
-                 "यह मंदिर अपनी होरकानिके अर्पण परंपरा के लिए व्यापक रूप से पहचाना जाता है, जहाँ भक्त मंदिर के उत्सवों के लिए वस्तुओं का योगदान करते हैं। यह सुंदर प्रथा सामूहिक भक्ति और सामुदायिक एकता की अपार शक्ति का प्रतीक है।")}
+                "ದೇವಸ್ಥಾನವು ತನ್ನ ಹೊರಕಾಣಿಕೆ ಸಮರ್ಪಣಾ ಪರಂಪರೆಗೆ ವ್ಯಾಪಕವಾಗಿ ಗುರುತಿಸಲ್ಪಟ್ಟಿದೆ, ಇಲ್ಲಿ ಭಕ್ತರು ದೇವಸ್ಥಾನದ ಉತ್ಸವಗಳಿಗಾಗಿ ವಸ್ತುಗಳನ್ನು ಅರ್ಪಿಸುತ್ತಾರೆ. ಈ ಸುಂದರ ಆಚರಣೆಯು ಸಾಮೂಹಿಕ ಭಕ್ತಿ ಮತ್ತು ಸಮುದಾಯದ ಏಕತೆಯ ಅಪಾರ ಶಕ್ತಿಯನ್ನು ಸಂಕೇತಿಸುತ್ತದೆ.",
+                "यह मंदिर अपनी होरकानिके अर्पण परंपरा के लिए व्यापक रूप से पहचाना जाता है, जहाँ भक्त मंदिर के उत्सवों के लिए वस्तुओं का योगदान करते हैं। यह सुंदर प्रथा सामूहिक भक्ति और सामुदायिक एकता की अपार शक्ति का प्रतीक है।")}
             </p>
             <p className="text-gray-700 leading-relaxed relative z-10">
               {t("Through these offerings, the temple continues to feed thousands of visiting devotees during grand festivals, sustaining the core values of Anna Daanam (the offering of food) and selfless service.",
-                 "ಈ ಅರ್ಪಣೆಗಳ ಮೂಲಕ, ದೇವಸ್ಥಾನವು ಭವ್ಯ ಉತ್ಸವಗಳ ಸಮಯದಲ್ಲಿ ಸಾವಿರಾರು ಭಕ್ತರಿಗೆ ಅನ್ನದಾನವನ್ನು ನೀಡುತ್ತಾ ಸಾಗಿದೆ, ಇದು ಅನ್ನದಾನ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯ ಮೂಲ ಮೌಲ್ಯಗಳನ್ನು ಉಳಿಸಿಕೊಂಡಿದೆ.",
-                 "इन अर्पणों के माध्यम से, मंदिर भव्य उत्सवों के दौरान हजारों आने वाले भक्तों को खिलाना जारी रखता है, जो अन्न दानम (भोजन का अर्पण) और निस्वार्थ सेवा के मूल मूल्यों को बनाए रखता है।")}
+                "ಈ ಅರ್ಪಣೆಗಳ ಮೂಲಕ, ದೇವಸ್ಥಾನವು ಭವ್ಯ ಉತ್ಸವಗಳ ಸಮಯದಲ್ಲಿ ಸಾವಿರಾರು ಭಕ್ತರಿಗೆ ಅನ್ನದಾನವನ್ನು ನೀಡುತ್ತಾ ಸಾಗಿದೆ, ಇದು ಅನ್ನದಾನ ಮತ್ತು ನಿಸ್ವಾರ್ಥ ಸೇವೆಯ ಮೂಲ ಮೌಲ್ಯಗಳನ್ನು ಉಳಿಸಿಕೊಂಡಿದೆ.",
+                "इन अर्पणों के माध्यम से, मंदिर भव्य उत्सवों के दौरान हजारों आने वाले भक्तों को खिलाना जारी रखता है, जो अन्न दानम (भोजन का अर्पण) और निस्वार्थ सेवा के मूल मूल्यों को बनाए रखता है।")}
             </p>
           </div>
         </div>

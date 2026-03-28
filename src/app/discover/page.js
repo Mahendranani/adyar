@@ -80,10 +80,10 @@ export default function DiscoverPage() {
       {/* Page Header */}
       <section className="relative py-15 h-140 w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 select-none pointer-events-none">
-          <Image 
-            src="/images/saripalla/view2.webp" 
-            alt="Discover" 
-            fill 
+          <Image
+            src="/images/saripalla/view2.webp"
+            alt="Discover"
+            fill
             className="object-cover"
             priority
           />
@@ -94,8 +94,8 @@ export default function DiscoverPage() {
           </h1>
           <p className="text-lg text-white/90 max-w-2xl mx-auto">
             {t("Explore the spiritual centers and natural wonders surrounding our sacred temple. A journey through the heart of Adyar.",
-               "ನಮ್ಮ ಪವಿತ್ರ ದೇವಾಲಯದ ಸುತ್ತಮುತ್ತಲಿನ ಆಧ್ಯಾತ್ಮಿಕ ಕೇಂದ್ರಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಅದ್ಭುತಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
-               "हमारे पवित्र मंदिर के आसपास के आध्यात्मिक केंद्रों और प्राकृतिक अजूबों का अन्वेषण करें।")}
+              "ನಮ್ಮ ಪವಿತ್ರ ದೇವಾಲಯದ ಸುತ್ತಮುತ್ತಲಿನ ಆಧ್ಯಾತ್ಮಿಕ ಕೇಂದ್ರಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಅದ್ಭುತಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+              "हमारे पवित्र मंदिर के आसपास के आध्यात्मिक केंद्रों और प्राकृतिक अजूबों का अन्वेषण करें।")}
           </p>
         </div>
       </section>
@@ -106,7 +106,7 @@ export default function DiscoverPage() {
           <section key={loc.id} className={`py-16 md:py-24 flex flex-col md:flex-row gap-12 items-center ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
             {/* Image Area */}
             <div className="w-full md:w-1/2 group">
-              <div 
+              <div
                 className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform transition-all duration-500 group-hover:scale-105 group-hover:-rotate-1 cursor-pointer"
                 onClick={() => setSelectedImage(loc.image)}
               >
@@ -137,7 +137,7 @@ export default function DiscoverPage() {
               <p className="text-lg text-gray-700 leading-relaxed mb-8">
                 {t(loc.description.en, loc.description.kn, loc.description.hi)}
               </p>
-              
+
               <Button
                 variant="outline"
                 className="mt-6 self-start px-4 py-1.5 text-[10px] border-[var(--color-saffron)] text-[var(--color-saffron)] hover:bg-[var(--color-saffron)] hover:text-white rounded-lg shadow-sm"
@@ -159,23 +159,23 @@ export default function DiscoverPage() {
           </h3>
           <p className="text-gray-500 max-w-xl mx-auto">
             {t("Extend your pilgrimage by visiting these beautiful locations that reflect the divine creation surrounding Sri Veeranjaneya Swamy Temple.",
-               "ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನದ ಸುತ್ತಮುತ್ತಲಿನ ದೈವಿಕ ಸೃಷ್ಟಿಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುವ ಈ ಸುಂದರ ಸ್ಥಳಗಳಿಗೆ ಭೇಟಿ ನೀಡುವ ಮೂಲಕ ನಿಮ್ಮ ಯಾತ್ರೆಯನ್ನು ವಿಸ್ತರಿಸಿ.",
-               "श्री वीरान्जनेय स्वामी मंदिर के आसपास की दिव्य रचना को दर्शाने वाले इन सुंदर स्थानों की यात्रा करके अपनी तीर्थयात्रा का विस्तार करें।")}
+              "ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನದ ಸುತ್ತಮುತ್ತಲಿನ ದೈವಿಕ ಸೃಷ್ಟಿಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುವ ಈ ಸುಂದರ ಸ್ಥಳಗಳಿಗೆ ಭೇಟಿ ನೀಡುವ ಮೂಲಕ ನಿಮ್ಮ ಯಾತ್ರೆಯನ್ನು ವಿಸ್ತರಿಸಿ.",
+              "श्री वीरान्जनेय स्वामी मंदिर के आसपास की दिव्य रचना को दर्शाने वाले इन सुंदर स्थानों की यात्रा करके अपनी तीर्थयात्रा का विस्तार करें।")}
           </p>
         </div>
       </section>
       {/* Image Modal */}
       {selectedImage && (
-        <div 
+        <div
           className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 md:p-8 transition-all duration-300 animate-fade-in"
           onClick={() => setSelectedImage(null)}
         >
-          <div 
+          <div
             className="relative max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl transition-all duration-500 transform animate-zoom-in"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close Button */}
-            <button 
+            <button
               className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/20 hover:bg-white/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95 group"
               onClick={() => setSelectedImage(null)}
             >

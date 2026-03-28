@@ -16,16 +16,16 @@ export default function GalleryPage() {
   ];
 
   const videos = [
-    { 
-      src: "/videos/temple-video-1.mp4", 
+    {
+      src: "/videos/temple-video-1.mp4",
       title: { en: "Temple Overview", kn: "ದೇವಸ್ಥಾನದ ಅವಲೋಕನ", hi: "मंदिर का अवलोकन" },
     },
-    { 
-      src: "/videos/temple-video-2.mp4", 
+    {
+      src: "/videos/temple-video-2.mp4",
       title: { en: "Festival Highlights", kn: "ಉತ್ಸವದ ಪ್ರಮುಖ ಕ್ಷಣಗಳು", hi: " उत्सव की मुख्य झलकियाँ" },
     },
-    { 
-      src: "/videos/temple-video-3.mp4", 
+    {
+      src: "/videos/temple-video-3.mp4",
       title: { en: "Spiritual Atmosphere", kn: "ಆಧ್ಯಾತ್ಮಿಕ ವಾತಾವರಣ", hi: "आध्यात्मिक वातावरण" },
     },
   ];
@@ -36,10 +36,10 @@ export default function GalleryPage() {
 
       <section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image 
-            src="/images/8.jpeg" 
-            alt="Discover" 
-            fill 
+          <Image
+            src="/images/8.jpeg"
+            alt="Discover"
+            fill
             className="object-cover"
             priority
           />
@@ -47,29 +47,27 @@ export default function GalleryPage() {
         <div className="relative z-10 text-center px-4 my-5">
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4 drop-shadow-md">{t("Temple Gallery", "ದೇವಸ್ಥಾನದ ಗ್ಯಾಲರಿ", "मंदिर गैलरी")}</h1>
           <p className="text-white/80 text-sm font-md mb-4 block">{t("A visual journey through the sacred moments, grand celebrations, and the beautiful architecture of our spiritual home.",
-              "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.",
-              "हमारे आध्यात्मिक घर के पवित्र क्षणों, भव्य उत्सवों और सुंदर वास्तुकला की एक दृश्य यात्रा।")}</p>          </div>
+            "ನಮ್ಮ ಆಧ್ಯಾತ್ಮಿಕ ಮನೆಯ ಪವಿತ್ರ ಕ್ಷಣಗಳು, ಭವ್ಯ ಆಚರಣೆಗಳು ಮತ್ತು ಸುಂದರ ವಾಸ್ತುಶಿಲ್ಪದ ಒಂದು ದೃಶ್ಯ ಪಯಣ.",
+            "हमारे आध्यात्मिक घर के पवित्र क्षणों, भव्य उत्सवों और सुंदर वास्तुकला की एक दृश्य यात्रा।")}</p>          </div>
       </section>
       {/* Tab Switcher */}
       <section className="py-12 border-b border-gray-200 bg-white shadow-sm sticky top-20 z-30">
         <div className="max-w-7xl mx-auto px-4 flex justify-center gap-8">
           <button
             onClick={() => setActiveTab("photos")}
-            className={`text-xl font-medium pb-2 px-4 transition-all ${
-              activeTab === "photos" 
-                ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]" 
+            className={`text-xl font-medium pb-2 px-4 transition-all ${activeTab === "photos"
+                ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]"
                 : "text-gray-400 hover:text-gray-600"
-            }`}
+              }`}
           >
             {t("Photos", "ಚಿತ್ರಗಳು", "तस्वीरें")}
           </button>
           <button
             onClick={() => setActiveTab("videos")}
-            className={`text-xl font-medium pb-2 px-4 transition-all ${
-              activeTab === "videos" 
-                ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]" 
+            className={`text-xl font-medium pb-2 px-4 transition-all ${activeTab === "videos"
+                ? "text-[var(--color-saffron)] border-b-4 border-[var(--color-saffron)]"
                 : "text-gray-400 hover:text-gray-600"
-            }`}
+              }`}
           >
             {t("Videos", "ವೀಡಿಯೊಗಳು", "वीडियो")}
           </button>
@@ -81,8 +79,8 @@ export default function GalleryPage() {
         {activeTab === "photos" ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {photos.map((imgSrc, idx) => (
-              <div 
-                key={idx} 
+              <div
+                key={idx}
                 className="group relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border-2 border-white hover:border-[var(--color-saffron)] transition-all duration-500 cursor-pointer"
                 onClick={() => setSelectedImage(imgSrc)}
               >
@@ -122,16 +120,16 @@ export default function GalleryPage() {
 
       {/* Image Modal */}
       {selectedImage && (
-        <div 
+        <div
           className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 md:p-8 transition-all duration-300 animate-fade-in"
           onClick={() => setSelectedImage(null)}
         >
-          <div 
+          <div
             className="relative max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl transition-all duration-500 transform animate-zoom-in"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close Button */}
-            <button 
+            <button
               className="absolute top-4 right-4 z-10 w-10 h-10 bg-white/20 hover:bg-white/40 backdrop-blur-md rounded-full flex items-center justify-center text-white transition-all scale-100 hover:scale-110 active:scale-95 group"
               onClick={() => setSelectedImage(null)}
             >

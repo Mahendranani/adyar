@@ -46,13 +46,14 @@ export default function HowToReachPage() {
     <div className="flex flex-col min-h-screen pt-0 bg-white">
       {/* Header */}
 
-<section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden">
+<section className="relative py-24 h-120 w-full flex items-center justify-center overflow-hidden bg-[#0c0c0c]">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/saripalla/view5.webp"
             alt="Discover"
             fill
-            className="object-cover "
+            className="object-contain "
+            priority
             unoptimized
           />
         </div>

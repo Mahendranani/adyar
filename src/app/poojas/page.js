@@ -171,13 +171,14 @@ export default function PoojasPage() {
     <div className="flex flex-col min-h-screen pt-0">
       {/* Page Header */}
 
-<section className="relative h-120 w-full flex items-center justify-center overflow-hidden">
+<section className="relative h-120 w-full flex items-center justify-center overflow-hidden bg-[#0c0c0c]">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/lord-hanuman2.jpg"
             alt="Temple Architecture"
             fill
-            className="object-cover"
+            className="object-contain"
+            priority
             unoptimized
           />
         </div>
