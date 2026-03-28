@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Footer() {
@@ -7,15 +8,21 @@ export default function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="bg-white text-gray-700 pt-16 pb-8 border-t-8 border-[var(--color-saffron)] shadow-[0_-10px_20px_rgba(0,0,0,0.02)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="relative bg-[#FEFEFD] text-gray-700 pt-16 pb-8 border-t-8 border-[var(--color-saffron)]/100 shadow-[0_-10px_20px_rgba(0,0,0,0.02)] overflow-hidden">
+      {/* Background Watermarks */}
+      <div className="absolute top-0 left-0 w-64 h-64 opacity-[0.05] pointer-events-none select-none -z-0 -translate-x-1/4 -translate-y-1/4 rotate-90 scale-150">
+        <Image src="/images/footer/flower.png" alt="" fill className="object-contain" />
+      </div>
+      <div className="absolute bottom-0 right-0 w-80 h-80 opacity-[0.05] pointer-events-none select-none -z-0 translate-x-1/4 translate-y-1/4 rotate-270 scale-125">
+        <Image src="/images/footer/flower.png" alt="" fill className="object-contain" />
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
-          
           {/* About */}
           <div className="flex flex-col items-center md:items-start space-y-4">
             <div className="flex items-center space-x-3 text-[var(--color-saffron)]">
-              <span className="text-3xl">ॐ</span>
-              <span className="text-xl font-serif font-bold uppercase  text-[var(--color-text-dark)]">{t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}</span>
+              <Image src="/images/logo/hanumanlogo.webp" alt="Hanuman Temple Logo" width={250} height={250} />
             </div>
             <p className="text-sm leading-relaxed max-w-sm">
               {t("Adyar Sri Veeranjaneya Swamy Temple is a well-established religious institution committed to preserving spiritual values, cultural practices, and community engagement.",

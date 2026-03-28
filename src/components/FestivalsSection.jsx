@@ -6,7 +6,14 @@ export default function FestivalsSection({ id = "festivals" }) {
   return (
     <section id={id} className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full scroll-mt-20">
       <div className="text-center mb-16">
-        <span className="text-[var(--color-saffron)] font-bold tracking-widest uppercase text-sm mb-4 block">{t("Our Traditions", "ನಮ್ಮ ಸಂಪ್ರದಾಯಗಳು", "हमारी परंपराएं")}</span>
+        <div className="relative inline-block mb-4">
+          <span className="absolute inset-0 flex items-center justify-center text-6xl opacity-[0.05] pointer-events-none select-none font-serif -z-0">
+            ॐ
+          </span>
+          <span className="relative z-10 text-[var(--color-saffron)] font-bold uppercase text-sm block">
+            {t("|| Our Traditions ||", "|| ನಮ್ಮ ಸಂಪ್ರದಾಯಗಳು ||", "|| हमारी परंपराएं ||")}
+          </span>
+        </div>
         <h2 className="text-4xl md:text-5xl font-serif font-bold text-[var(--color-text-dark)] mb-6">{t("Festivals & Celebrations", "ಹಬ್ಬಗಳು ಮತ್ತು ಉತ್ಸವಗಳು", "त्यौहार और उत्सव")}</h2>
         <div className="w-24 h-1 bg-[var(--color-saffron)] mx-auto"></div>
       </div>

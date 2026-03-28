@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -76,56 +77,41 @@ export default function Navbar() {
   ];
 
   const leftLinks = [
-    { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
+    // { name: t("Home", "ಮುಖಪುಟ", "मुख्यपृष्ठ"), href: "/" },
     { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
     { name: t("Discover", "ಶೋಧಿಸಿ", "खोजें"), href: "/discover" },
     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
   ];
 
   const rightLinks = [
-    {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
+    // {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
     { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
     { name: t("Gallery", "ಚಿತ್ರಸಂಪುಟ", "गैलरी"), href: "/gallery" },
-    { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
+    // { name: t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुँचें"), href: "/how-to-reach" },
   ];
 
   const allLinks = [...leftLinks, ...rightLinks];
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-100 transition-all duration-300 ${
         isScrolled
-          ? "bg-white/95 backdrop-blur-md shadow-lg py-3 text-[var(--color-text-dark)]"
-          : "bg-white/90 backdrop-blur-sm border-b border-[var(--color-saffron)]/10 py-4 text-[var(--color-text-dark)]"
+          ? "bg-white shadow-lg text-[var(--color-text-dark)]"
+          : " border-b border-[var(--color-saffron)]/10 text-white"
       }`}
     >
       <div className="max-w-10xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between md:justify-center items-center">
           
-          {/* Mobile Menu Button */}
-          <div className="md:hidden flex items-center">
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="focus:outline-none"
-              aria-label="Toggle Menu"
-            >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                {isMobileMenuOpen ? (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                ) : (
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16m-7 6h7" />
-                )}
-              </svg>
-            </button>
-          </div>
+  
 
           {/* Desktop Left Links */}
-          <div className="hidden md:flex items-center space-x-6">
+          <div className="hidden md:flex items-center space-x-4">
             {leftLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className={`text-sm uppercase font-medium hover:text-[var(--color-saffron)] transition-colors ${
+                className={`text-sm uppercase font-sm hover:text-[var(--color-saffron)] transition-colors ${
                   pathname === link.href ? "text-[var(--color-saffron)]" : ""
                 }`}
               >
@@ -136,13 +122,16 @@ export default function Navbar() {
 
           {/* Center Logo Area */}
           <div className="flex-1 md:flex-none flex justify-center md:px-12">
-            <Link href="/" className="flex flex-col items-center group">
-              <div className={`text-3xl transition-colors duration-300 ${isScrolled ? 'text-[var(--color-gold)]' : 'text-[var(--color-saffron)]'}`}>
-                ॐ
+            <Link href="/" className="flex items-center group">
+              <div className="relative h-48 w-48 md:h-48 md:w-48 transition-transform duration-300 group-hover:scale-110">
+                <Image
+                  src="/images/logo/hanumanlogo.webp"
+                  alt="Hanuman Temple Logo"
+                  fill
+                  className="object-contain"
+                  priority
+                />
               </div>
-              <span className="text-xl md:text-2xl font-serif font-bold  mt-1 text-center leading-none uppercase">
-                {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}
-              </span>
             </Link>
           </div>
 
@@ -161,7 +150,7 @@ export default function Navbar() {
             ))}
             
             {/* Language Toggle Desktop */}
-            <div className="ml-4 flex bg-gray-100/50 rounded-full p-1 border border-[var(--color-saffron)]/10">
+            <div className="ml-4 flex bg-white rounded-full p-1 border border-[var(--color-saffron)]/10">
               {['en', 'kn', 'hi'].map((lang) => (
                 <button
                   key={lang}
@@ -178,8 +167,25 @@ export default function Navbar() {
             </div>
           </div>
 
+          {/* Mobile Menu Button */}
+
+          <div className="md:hidden flex items-center">
+            <button
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              className="focus:outline-none"
+              aria-label="Toggle Menu"
+            >
+              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                {isMobileMenuOpen ? (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16m-7 6h7" />
+                )}
+              </svg>
+            </button>
+          </div>    
           {/* Language Toggle Mobile (Outside) */}
-          <div className="md:hidden flex items-center ml-2">
+          {/* <div className="md:hidden flex items-center ml-2">
             <div className="flex bg-gray-100/50 rounded-full p-0.5 border border-[var(--color-saffron)]/10">
               {['en', 'kn', 'hi'].map((lang) => (
                 <button
@@ -194,8 +200,8 @@ export default function Navbar() {
                   {lang.toUpperCase()}
                 </button>
               ))}
-            </div>
-          </div>
+            </div> */}
+          {/* </div> */}
         </div>
       </div>
 
@@ -207,10 +213,17 @@ export default function Navbar() {
       >
         <div className="h-full flex flex-col relative overflow-hidden">
           {/* Mobile Header */}
-          <div className="flex justify-between items-center px-6 py-6 border-b border-gray-100 bg-white sticky top-0 z-10">
-            <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-2">
-              <span className="text-2xl text-[var(--color-saffron)] font-medium">ॐ</span>
-              <span className="text-xl font-serif font-medium text-[var(--color-saffron)] uppercase">
+          <div className="flex justify-between items-center px-6 py-4 border-b border-gray-100 bg-white sticky top-0 z-0">
+            <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
+              <div className="relative h-8 w-8">
+                <Image
+                  src="/images/logo/hanumanlogo.webp"
+                  alt="Hanuman Temple Logo"
+                  fill
+                  className="object-contain"
+                />
+              </div>
+              <span className="text-xl font-serif font-medium text-[var(--color-saffron)] uppercase tracking-tight">
                 {t("Veeranjaneya", "ವೀರಾಂಜನೇಯ", "वीरान्जनेय")}
               </span>
             </Link>

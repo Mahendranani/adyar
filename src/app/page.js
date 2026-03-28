@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 import AboutSection from "@/components/AboutSection";
+import TimingsSection from "@/components/TimingsSection";
 import FestivalsSection from "@/components/FestivalsSection";
 import OrganizationSection from "@/components/OrganizationSection";
 import { useLanguage } from "@/context/LanguageContext";
@@ -31,10 +32,10 @@ export default function Home() {
 
         {/* Hero Content */}
         <div className="relative z-20 text-center px-4 max-w-5xl mx-auto mt-32 md:mt-40">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-8 drop-shadow-2xl">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-8 drop-shadow-2xl">
             {t("Adyar Sri Veeranjaneya Swamy Temple", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ", "अड्यार श्री वीरान्जनेय स्वामी मंदिर")}
           </h1>
-          <p className="text-lg md:text-2xl text-[var(--color-light-cream)] mb-12 font-medium drop-shadow-md max-w-3xl mx-auto">
+          <p className="text-xl md:text-xl text-[var(--color-light-cream)] mb-12 font-medium drop-shadow-md max-w-3xl mx-auto">
             {t("A Sacred Center of Devotion, Strength, and Spiritual Harmony", "ಭಕ್ತಿ, ಶಕ್ತಿ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಸಾಮರಸ್ಯದ ಪವಿತ್ರ ಕೇಂದ್ರ", "भक्ति, शक्ति और आध्यात्मिक सद्भाव का एक पवित्र केंद्र")}
           </p>
           
@@ -48,7 +49,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <AboutSection />
+      <TimingsSection />
       <OrganizationSection />
       <FestivalsSection />
     </div>
