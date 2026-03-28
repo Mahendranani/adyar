@@ -60,7 +60,7 @@ export default function FestivalsSection({ id = "festivals" }) {
       {/* Catalog Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
         {catalogFestivals.map((fest, idx) => (
-          <div key={idx} className="relative group h-[450px] w-full rounded-[3rem] overflow-hidden shadow-2xl transition-all duration-700 hover:-translate-y-3">
+          <div key={idx} className="relative group h-[450px] w-full rounded-2xl overflow-hidden shadow-2xl transition-all duration-700 hover:-translate-y-3">
             <Image 
               src={fest.image} 
               alt={fest.title} 
@@ -85,9 +85,8 @@ export default function FestivalsSection({ id = "festivals" }) {
 
       {/* Catalog Footer Actions */}
       <div className="flex justify-between items-center px-4">
-        <button className="bg-[var(--color-saffron)] hover:bg-black text-white px-12 py-5 rounded-full font-bold uppercase text-[10px] tracking-widest transition-all duration-300 shadow-xl flex items-center gap-4 group">
+        <button className="bg-[var(--color-saffron)] hover:bg-black text-white px-12 py-4 rounded-lg font-bold uppercase text-[10px] tracking-widest transition-all duration-300 shadow-xl flex items-center gap-4 group">
           {t("Explore All Traditions", "ಎಲ್ಲಾ ಸಂಪ್ರದಾಯಗಳನ್ನು ನೋಡಿ", "सभी परंपराएं देखें")}
-          <span className="transition-transform group-hover:translate-x-2 text-lg">→</span>
         </button>
       </div>
     </section>

@@ -39,7 +39,7 @@ export default function Navbar() {
         { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
         { name: t("Discover Adyar", "ಅಡ್ಯಾರ್ ಅನ್ವೇಷಿಸಿ", "अड्यार की खोज"), href: "/discover" },
         { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
-        {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
+        {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/events"},
         { name: t("Donation", "ದೇಣಿಗೆ", "दान"), href: "/donation" },
       ]
     },
@@ -82,7 +82,7 @@ export default function Navbar() {
     { name: t("History", "ಇತಿಹಾಸ", "इतिहास"), href: "/history" },
     { name: t("Discover", "ಶೋಧಿಸಿ", "खोजें"), href: "/discover" },
     { name: t("Poojas & Sevas", "ಸೇವೆಗಳು", "पूजा और सेवा"), href: "/poojas" },
-    {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/Events"},
+    {name: t("Events", "ಕಾರ್ಯಕ್ರಮಗಳು", "कार्यक्रम"), href: "/events"},
   ];
 
   const rightLinks = [
@@ -96,7 +96,7 @@ export default function Navbar() {
   const allLinks = [...leftLinks, ...rightLinks];
 
   // Routes where the hover color should be black
-  const blackHoverRoutes = ["/history", "/discover", "/donation", "/how-to-reach", "/contact", "/Events"];
+  const blackHoverRoutes = ["/history", "/discover", "/donation", "/how-to-reach", "/contact", "/events"];
   const hoverColorClass = blackHoverRoutes.includes(pathname) ? "hover:text-black" : "hover:text-[var(--color-saffron)]";
 
   return (
@@ -157,7 +157,7 @@ export default function Navbar() {
             ))}
             
             {/* Language Toggle Desktop */}
-            <div className="ml-auto flex flex-end bg-white rounded-full p-1 border border-[var(--color-saffron)]/10">
+            <div className="ml-auto flex justify-end bg-white rounded-full p-1 border border-[var(--color-saffron)]/10">
               {['en', 'kn', 'hi'].map((lang) => (
                 <button
                   key={lang}

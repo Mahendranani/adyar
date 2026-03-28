@@ -52,8 +52,9 @@ export default function Footer() {
             <div className="text-sm space-y-2">
               <p>{t("Adyar, Mangaluru,", "ಅಡ್ಯಾರ್, ಮಂಗಳೂರು,", "अड्यार, मंगलुरु,")}<br/>{t("Karnataka – 575007", "ಕರ್ನಾಟಕ – 575007", "कर्नाटक – 575007")}</p>
               <p className="pt-2 text-[var(--color-saffron)] font-medium">{t("Timings", "ಸಮಯ", "समय")}</p>
-              <p>{t("Morning: 6:00 AM – 12:00 PM", "ಬೆಳಿಗ್ಗೆ: 6:00 – 12:00", "सुबह: 6:00 - 12:00")}</p>
-              <p>{t("Evening: 5:00 PM – 8:30 PM", "ಸಂಜೆ: 5:00 – 8:30", "शाम: 5:00 - 8:30")}</p>
+              <p>{t("Morning: 6:30 AM – 8:00 AM", "ಬೆಳಿಗ್ಗೆ: 6:30 – 8:00", "सुबह: 6:30 - 8:00")}</p>
+              <p>{t("Afternoon: 12:30 PM", "ಮಧ್ಯಾಹ್ನ: 12:30", "दोपहर: 12:30")}</p>
+              <p>{t("Night: 7:30 PM – 8:30 PM", "ರಾತ್ರಿ: 7:30 – 8:30", "रात: 7:30 - 8:30")}</p>
               <div className="pt-2">
                 <p>{t("Phone:", "ದೂರವಾಣಿ:", "फ़ोन:")} +91 XXXXX XXXXX</p>
                 <p>{t("Email:", "ಇಮೇಲ್:")} info@veeranjaneyatemple.org</p>

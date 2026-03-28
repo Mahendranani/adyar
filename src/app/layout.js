@@ -20,7 +20,9 @@ export const metadata = {
   title: "Adyar Sri Veeranjaneya Swamy Temple",
   description: "A Sacred Center of Devotion, Strength, and Spiritual Harmony",
   icons: {
-    icon: '/images/logo/hanuman.jpg',
+    icon: '/images/logo/hanumanlogo.webp',
+    shortcut: '/images/logo/hanumanlogo.webp',
+    apple: '/images/logo/hanumanlogo.webp',
   },
 };
 

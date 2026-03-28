@@ -26,10 +26,10 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen pt-0">
+    <div className="flex flex-col pt-0">
       
       {/* Map Placeholder or Visual Banner */}
-      <section className="h-120 sm:h-80 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
+      <section className="h-120 sm:h-100 bg-gray-200 relative w-full flex items-center justify-center overflow-hidden">
         {/* Simulating a map visual or hero image depending on available setup */}
         <div className="absolute inset-0 bg-[var(--color-saffron)] opacity-90"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-saffron)] via-transparent to-[var(--color-saffron)] opacity-40"></div>
