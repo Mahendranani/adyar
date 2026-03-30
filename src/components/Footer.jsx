@@ -67,8 +67,9 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-gray-100 text-center text-xs">
           <p>&copy; {currentYear} {t("Adyar Sri Veeranjaneya Swamy Temple. All Rights Reserved.", "ಅಡ್ಯಾರ್ ಶ್ರೀ ವೀರಾಂಜನೇಯ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.", "अड्यार श्री वीरान्जनेय स्वामी मंदिर। सर्वाधिकार सुरक्षित।")}</p>
         </div>
-        <div className="mt-4 text-center text-md">
-          <p>{t("Designed and Developed by", "ವಿನ್ಯಾಸ ಮತ್ತು ಅಭಿವೃದ್ಧಿ:", "द्वारा डिजाइन और विकसित:") } <a href="https://brandandbrandz.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-saffron)] transition-colors">Brand & Brandz</a></p>
+        <div className="mt-4 flex flex-col md:flex-row justify-between items-center text-sm text-center md:text-left space-y-2 md:space-y-0">
+          <p>{t("Designed and Developed by", "ವಿನ್ಯಾಸ ಮತ್ತು ಅಭಿವೃದ್ಧಿ:", "द्वारा डिजाइन और विकसित:") } <a href="https://brandandbrandz.com" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-saffron)] transition-colors">Brand & Brandz</a> & Devora Technologies</p>
+          <p>{t("Tech & Website handled by", "ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ನಿರ್ವಹಣೆ:", "तकनीक और वेबसाइट प्रबंधन:") } Sahyadri Students</p>
         </div>
       </div>
     </footer>
