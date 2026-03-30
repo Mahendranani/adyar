@@ -3,6 +3,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 import { useLanguage } from "@/context/LanguageContext";
+import { addItem } from "@/app/committee-dashboard/lib/db";
 
 export default function DonationPage() {
   const { t } = useLanguage();
@@ -26,6 +27,18 @@ export default function DonationPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const finalAmount = formData.customAmount || formData.amount;
+    
+    // Save to Local DB for Dashboard
+    addItem("donations", {
+      name: formData.name,
+      phone: formData.phone,
+      category: formData.category,
+      amount: finalAmount,
+      email: formData.email,
+      date: new Date().toISOString(),
+      language: "en" 
+    });
+
     alert(t(`Initiating secure payment of ₹${finalAmount} for ${formData.category}.`, 
             `₹${finalAmount} ಮೊತ್ತದ ಸುರಕ್ಷಿತ ಪಾವತಿಯನ್ನು ${t(formData.category, {
               "General Donation": "ಸಾಮಾನ್ಯ ದೇಣಿಗೆ",

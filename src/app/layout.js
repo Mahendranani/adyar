@@ -1,20 +1,29 @@
 import "./globals.css";
-import { Poppins, Cute_Font } from "next/font/google";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import FlashPage from "@/components/FlashPage";
+import { Poppins, Cute_Font, Noto_Sans_Kannada, Inter } from "next/font/google";
+import LayoutWrapper from "@/components/LayoutWrapper";
 import { LanguageProvider } from "@/context/LanguageContext";
 
 const poppins = Poppins({
-  subsets: ["latin", "kannada", "devanagari"],
+  subsets: ["latin", "devanagari"],
   weight: ["300", "400", "500", "600", "700", "800"],
   variable: "--font-poppins",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
 });
 
 const cuteFont = Cute_Font({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-cute-latin",
+});
+
+const notoSansKannada = Noto_Sans_Kannada({
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-noto-kannada",
+  subsets: ["kannada"],
 });
 
 export const metadata = {
@@ -29,15 +38,12 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`scroll-smooth ${poppins.variable} ${cuteFont.variable}`}>
+    <html lang="en" className={`scroll-smooth ${poppins.variable} ${inter.variable} ${cuteFont.variable} ${notoSansKannada.variable}`}>
       <body className={`${poppins.className} antialiased min-h-screen flex flex-col`}>
         <LanguageProvider>
-          <FlashPage />
-          <Navbar />
-          <main className="flex-grow">
+          <LayoutWrapper>
             {children}
-          </main>
-          <Footer />
+          </LayoutWrapper>
         </LanguageProvider>
       </body>
     </html>

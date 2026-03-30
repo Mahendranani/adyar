@@ -43,6 +43,7 @@ export default function Footer() {
               <Link href="/donation" className="hover:text-[var(--color-saffron)] transition-colors">{t("Donation", "ದೇಣಿಗೆ", "दान")}</Link>
               <Link href="/how-to-reach" className="hover:text-[var(--color-saffron)] transition-colors">{t("How to Reach", "ತಲುಪುವುದು ಹೇಗೆ", "कैसे पहुंचें")}</Link>
               <Link href="/contact" className="hover:text-[var(--color-saffron)] transition-colors">{t("Contact", "ಸಂಪರ್ಕ", "संपर्क")}</Link>
+              <Link href="/committee-dashboard/login" className="hover:text-[var(--color-saffron)] transition-colors font-bold text-[var(--color-saffron)]">Dashboard</Link>
             </div>
           </div>
 

@@ -3,8 +3,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-poppins), "Poppins", sans-serif;
-  --font-serif: var(--font-poppins), "Poppins", serif;
+  --font-sans: var(--font-poppins), var(--font-noto-kannada), "Poppins", sans-serif;
+  --font-serif: var(--font-poppins), var(--font-noto-kannada), "Poppins", serif;
+  --font-inter: var(--font-inter), sans-serif;
   --font-cute-latin: var(--font-cute-latin), sans-serif;
   
   --color-saffron: #ea580c; /* Deeper orange/saffron */
